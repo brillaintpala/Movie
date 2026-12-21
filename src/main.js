@@ -1,5 +1,4 @@
-import * as THREE from 'three';
-import './style.css';
+import * as THREE from '../vendor/three.module.min.js';
 
 const beats = [
   {title:'The Dark Side', kicker:'SEQUENCE 01 / THE SIGNAL', over:'KESTREL STATION · 03:17', headline:'A signal from the dark.', line:'Three short pulses. A pause. Three more.', note:"A routine calibration catches an impossible signal on Kestrel's aging lunar array.", caption:'ORA: Unexpected signal detected.', color:0x273b57},
