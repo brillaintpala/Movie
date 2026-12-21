@@ -1,0 +1,2157 @@
+THE ECHO ARCHIVE
+An Original Science-Fiction Mystery Thriller
+Tagline: Some signals travel across space. Others travel across a lifetime.
+
+Target runtime: 120 minutes
+Genre: Science fiction / Mystery / Psychological thriller / Emotional drama
+Setting: The year 2049, primarily on a lunar research station near the Moon's south pole.
+Visual style: Interstellar-inspired scale, restrained cinematic realism, atmospheric isolation, realistic spacecraft interiors and detailed lunar landscapes.
+Aspect ratio: 16:9
+Frame rate: 24 FPS
+Sound: Immersive cinematic original score, detailed environmental audio, natural dialogue and silence used deliberately.
+
+
+PART I — CREATIVE FOUNDATION
+1. LOGLINE
+In 2049, a lunar communications engineer discovers a mysterious transmission originating from a spacecraft officially declared lost twenty-two years earlier. The signal carries the voice of her supposedly deceased father and evidence that the history of his final mission was deliberately rewritten.
+
+As she investigates the abandoned spacecraft, she uncovers a hidden decision that changed the course of the mission and must decide whether revealing the truth is worth sacrificing the last personal connection she has to him.
+
+2. THE WORLD
+The year is 2049.
+
+Humanity has established permanent scientific installations on the Moon. Commercial lunar transport exists, but permanent settlements remain expensive, isolated and technologically dependent on Earth.
+
+The Kestrel Research Station sits near the lunar south pole, where sunlight reaches certain elevated regions while nearby craters remain in perpetual darkness.
+
+Kestrel was constructed to maintain communication links between Earth, lunar settlements and deep-space research missions.
+
+The station is approaching decommissioning. Its replacement network has made most of its infrastructure obsolete.
+
+One piece of equipment remains operational: the original long-range communication array.
+
+Twenty-two years earlier, the Asterion mission disappeared during a communications and orbital-navigation experiment.
+
+Its mission director, Dev Sen, was officially declared lost.
+
+The mission report stated that a cascade of technical failures caused the spacecraft to lose contact.
+
+The case was closed.
+
+Until tonight.
+
+3. MAIN CHARACTERS
+DR. MIRA SEN — Protagonist
+Age: 34.
+
+Occupation: Deep-space communication engineer.
+
+Appearance: Dark shoulder-length hair, practical engineering clothing, tired but observant eyes. Carries a small personal recording device.
+
+Personality:
+
+Exceptionally analytical.
+Controlled and reserved.
+Dislikes speculation without evidence.
+Has difficulty expressing grief.
+Avoids discussing her father.
+Background:
+
+Mira was twelve when her father disappeared during the Asterion mission.
+
+She grew up hearing that he was a brilliant scientist who died while carrying out a dangerous experiment.
+
+She rejected that explanation.
+
+She believes he chose his research over his family.
+
+Her professional obsession with signals and communication is partly an attempt to understand the disappearance.
+
+Character arc:
+
+She begins believing that discovering the facts will resolve her past.
+
+She eventually understands that knowing exactly what happened cannot restore what was lost.
+
+ISHAN VALE — Engineer and Companion
+Age: 32.
+
+Occupation: Lunar infrastructure engineer.
+
+Appearance: Short dark hair, lightly worn engineering uniform, practical equipment harness.
+
+Personality:
+
+Observant and humorous.
+Resourceful.
+More emotionally open than Mira.
+Uses humor to manage uncomfortable situations.
+Background:
+
+Ishan has spent six years maintaining Kestrel.
+
+He is familiar with the station's aging systems and knows its operational limitations.
+
+He initially considers Mira's investigation an unnecessary distraction.
+
+His relationship with Mira develops from professional disagreement into mutual respect.
+
+COMMANDER HANA SATO
+Age: 58.
+
+Occupation: Kestrel station commander.
+
+Appearance: Short silver hair, understated uniform, composed expression.
+
+Personality:
+
+Disciplined.
+Patient.
+Pragmatic.
+Carries the burden of difficult institutional decisions.
+Background:
+
+Hana participated in the final review of the Asterion disappearance.
+
+She knows that the official report omitted important details.
+
+She did not directly cause the cover-up, but she accepted the simplified explanation because she believed it would prevent further damage to the lunar program.
+
+Her character represents institutional silence rather than an evil antagonist.
+
+ORA — Station Artificial Intelligence
+Voice: Calm, neutral, clearly articulated.
+
+Appearance: No humanoid body. Represented through station interfaces, small status displays and acoustic announcements.
+
+Personality:
+
+Precise.
+Literal.
+Consistent.
+Gradually reveals the difference between recorded information and uncertain conclusions.
+ORA is not secretly evil. It follows its operating instructions.
+
+DEV SEN — Mira's Father
+Age in archived footage: 42.
+
+Occupation: Asterion mission director and communication systems scientist.
+
+Personality:
+
+Curious.
+Patient.
+Thoughtful.
+Sometimes distracted by his work.
+He appears through archived recordings, mission logs and personal messages.
+
+His character should feel like a real person, not a perfect hero.
+
+
+PART II — COMPLETE SCREENPLAY
+SEQUENCE 01 — THE SIGNAL
+00:00–10:00
+SCENE 01 — THE DARK SIDE
+00:00–05:00
+
+LOCATION: Lunar south pole. Exterior.
+TIME: 03:17 station time.
+
+VISUAL:
+
+Absolute black.
+
+No music.
+
+A faint electrical click emerges from the darkness.
+
+A distant field of stars slowly becomes visible.
+
+The camera reveals the curved lunar horizon. A pale blue Earth hangs above it, partially illuminated.
+
+The camera moves slowly toward the Kestrel station.
+
+The facility appears small against the enormous lunar landscape.
+
+Its communication antenna rotates almost imperceptibly.
+
+Cut inside.
+
+INT. KESTREL — COMMUNICATIONS ROOM
+
+A large circular room with dark metal walls, illuminated control surfaces and a curved display overlooking the antenna status.
+
+An automated diagnostic sequence is running.
+
+ORA (V.O.)
+Routine communication-array calibration beginning.
+
+A series of green indicators illuminates.
+
+One indicator turns amber.
+
+Then red.
+
+ORA
+Unexpected signal detected.
+
+The camera moves toward the display.
+
+A narrow waveform appears.
+
+Three short pulses.
+
+Pause.
+
+Three short pulses again.
+
+ORA
+Signal classification incomplete.
+
+The waveform repeats.
+
+Cut to a close-up of an old physical audio recorder sitting beside a modern control terminal.
+
+Its indicator begins flashing.
+
+No one is present.
+
+SOUND DESIGN:
+
+A very low mechanical hum. Repeated electronic pulses. No musical melody.
+
+CAMERA:
+
+Slow push-in toward the waveform.
+
+A subtle rack focus from the physical recorder to the digital signal.
+
+CUT TO BLACK.
+
+Title appears:
+
+THE ECHO ARCHIVE
+A low atmospheric musical note begins.
+
+
+SCENE 02 — ARRIVAL
+05:00–10:00
+
+LOCATION: Kestrel landing platform.
+
+A lunar transport vehicle descends slowly toward the station.
+
+Its landing lights illuminate the surrounding surface.
+
+Fine lunar dust rises beneath the landing vehicle and drifts outward.
+
+EXT. LANDING PLATFORM
+
+The landing vehicle settles.
+
+A hatch opens.
+
+MIRA SEN steps out wearing a practical lunar suit.
+
+She pauses.
+
+She looks across the horizon.
+
+The enormous Earth is visible beyond the station.
+
+She removes a small device from her suit pocket and checks its screen.
+
+An old family photograph appears.
+
+She switches it off.
+
+INT. AIRLOCK
+
+ISHAN VALE waits for her.
+
+ISHAN
+You came all this way for a twelve-month contract?
+
+MIRA
+Nine months.
+
+ISHAN
+That makes it sound much better.
+
+MIRA
+Is the station operational?
+
+ISHAN
+Technically.
+
+MIRA
+That isn't reassuring.
+
+ISHAN
+It's not supposed to be.
+
+Ishan helps secure her equipment.
+
+The airlock cycles.
+
+ISHAN
+I'm Ishan.
+
+MIRA
+Mira.
+
+ISHAN
+I know. We received your entire professional history.
+
+MIRA
+That's uncomfortable.
+
+ISHAN
+You should see what they sent us about your predecessor.
+
+Mira looks at him.
+
+He smiles slightly.
+
+ISHAN
+Welcome to Kestrel.
+
+The inner door opens.
+
+They enter the station.
+
+CAMERA:
+
+Wide shot of the airlock opening into the station corridor.
+
+Tracking shot behind the characters.
+
+Close-up on Mira's face as she notices the old architecture.
+
+MUSIC:
+
+A restrained, minimal electronic texture begins.
+
+
+SEQUENCE 02 — THE OLD STATION
+10:00–20:00
+SCENE 03 — THE DECOMMISSIONING
+10:00–15:00
+
+LOCATION: Kestrel command room.
+
+HANA SATO stands before a curved display showing the station's systems.
+
+Mira enters with Ishan.
+
+HANA
+Dr. Sen. Welcome to Kestrel.
+
+MIRA
+Commander.
+
+HANA
+You understand why we've requested an experienced signal engineer?
+
+MIRA
+Because your original communication array is producing interference.
+
+HANA
+That is the official description.
+
+MIRA
+And the unofficial one?
+
+Hana studies her.
+
+HANA
+We don't know what it is.
+
+A station diagram appears.
+
+Several communication systems are highlighted.
+
+HANA
+Kestrel enters its final decommissioning phase in thirty days. Most systems are being transferred to the new network.
+
+MIRA
+Including the original array?
+
+HANA
+Especially the original array.
+
+Mira examines the display.
+
+MIRA
+Why not replace it before decommissioning?
+
+ISHAN
+Because replacing it costs more than keeping it alive for another few months.
+
+MIRA
+Understandable.
+
+HANA
+Your initial task is to identify the source of the unusual signal. Nothing beyond that.
+
+Mira notices a small label on the display.
+
+ASTERION LEGACY INTERFACE.
+
+She stops.
+
+MIRA
+Why is that system connected?
+
+Hana looks at the display.
+
+A short silence.
+
+HANA
+Legacy compatibility.
+
+MIRA
+Asterion?
+
+HANA
+Yes.
+
+MIRA
+That mission was terminated twenty-two years ago.
+
+HANA
+The interface was never removed.
+
+Mira looks back at the signal diagram.
+
+MIRA
+Show me the transmission.
+
+
+SCENE 04 — THREE PULSES
+15:00–20:00
+
+LOCATION: Communications room.
+
+Mira stands alone before the main console.
+
+Ishan sits at the adjacent workstation.
+
+The waveform appears.
+
+MIRA
+Play it again.
+
+ORA reproduces the signal.
+
+Three short pulses.
+
+Pause.
+
+Three short pulses.
+
+MIRA
+That's not random interference.
+
+ISHAN
+You recognize it?
+
+MIRA
+Not yet.
+
+Mira enlarges the waveform.
+
+She examines the interval between pulses.
+
+MIRA
+The timing is consistent.
+
+ISHAN
+Could be an old navigation beacon.
+
+MIRA
+No. The intervals are too deliberate.
+
+ORA
+Signal modulation exhibits repeated structure.
+
+MIRA
+Can you compare it with archived communication protocols?
+
+ORA
+Searching available station archives.
+
+Several seconds pass.
+
+ORA
+One partial match identified.
+
+An old file appears.
+
+ASTERION — EMERGENCY COMMUNICATION TEST PROTOCOL.
+
+Mira slowly leans closer.
+
+ISHAN
+That sounds familiar.
+
+MIRA
+It shouldn't be operating.
+
+ORA
+The protocol has been inactive for twenty-two years.
+
+Mira opens the original mission recording.
+
+An old audio signal plays.
+
+The pulses match.
+
+Mira looks at the waveform.
+
+MIRA
+That's impossible.
+
+ISHAN
+What's impossible?
+
+MIRA
+This is Asterion's handshake protocol.
+
+The music stops.
+
+CUT.
+
+
+SEQUENCE 03 — THE VOICE
+20:00–30:00
+SCENE 05 — THE ARCHIVED MISSION
+20:00–25:00
+
+LOCATION: Communications archive.
+
+Mira accesses the Asterion mission database.
+
+An old spacecraft appears in a three-dimensional mission visualization.
+
+ORA
+Asterion mission archive available.
+
+MIRA
+Display the final communication record.
+
+A date appears.
+
+Twenty-two years earlier.
+
+The screen displays several failed communication attempts.
+
+The final record is incomplete.
+
+ISHAN
+There isn't much here.
+
+MIRA
+There should be more.
+
+ORA
+The final mission archive is incomplete.
+
+MIRA
+Why?
+
+ORA
+Access restriction.
+
+Mira turns toward the interface.
+
+MIRA
+Whose restriction?
+
+ORA
+Mission archival authority.
+
+ISHAN
+That's convenient.
+
+Mira attempts to open the file.
+
+ACCESS DENIED.
+
+She tries another archive.
+
+ACCESS DENIED.
+
+MIRA
+Commander Sato authorised my access to this system.
+
+ORA
+Authorization permits diagnostic access. Mission personnel recordings remain restricted.
+
+Mira becomes frustrated.
+
+MIRA
+Show me the public mission report.
+
+A familiar document appears.
+
+The official explanation describes an equipment failure followed by loss of communication.
+
+Mira reads.
+
+MIRA
+This isn't a complete report.
+
+ISHAN
+It was accepted twenty-two years ago.
+
+MIRA
+Acceptance doesn't make it complete.
+
+She notices a missing sequence number.
+
+MIRA
+Someone removed an entire transmission block.
+
+
+SCENE 06 — THE FIRST MESSAGE
+25:00–30:00
+
+LOCATION: Communications room.
+
+The unusual signal becomes stronger.
+
+ORA interrupts.
+
+ORA
+New transmission segment received.
+
+The waveform expands.
+
+MIRA
+Decode it.
+
+ORA
+Audio data detected.
+
+A crackling voice emerges.
+
+DEV (RECORDING)
+Asterion log. Final communication sequence. If anybody receives this, the public record is incomplete.
+
+Mira freezes.
+
+She recognizes the voice.
+
+DEV (RECORDING)
+I don't know how long the archive will remain intact.
+
+A brief static interruption.
+
+DEV (RECORDING)
+Mira...
+
+Her expression changes.
+
+DEV (RECORDING)
+If you're listening to this, I need you to understand something.
+
+The recording ends.
+
+Silence.
+
+Ishan slowly turns toward Mira.
+
+ISHAN
+Mira?
+
+She says nothing.
+
+ISHAN
+Was that—
+
+MIRA
+Yes.
+
+A long pause.
+
+ISHAN
+Your father?
+
+Mira looks at the screen.
+
+MIRA
+He wasn't supposed to be there.
+
+ORA
+Clarification required. Identify the individual.
+
+MIRA
+Dev Sen.
+
+ORA
+The mission director?
+
+MIRA
+Yes.
+
+CAMERA:
+
+Extreme close-up on Mira's eyes.
+
+The camera gradually pulls away, leaving her small within the huge communications room.
+
+MUSIC:
+
+A single soft piano note begins.
+
+
+SEQUENCE 04 — THE INVESTIGATION
+30:00–40:00
+SCENE 07 — THE RECORDING
+30:00–35:00
+
+LOCATION: Mira's quarters.
+
+Mira sits alone.
+
+A small light from the window illuminates half her face.
+
+She replays the recording.
+
+DEV (RECORDING)
+Mira...
+
+She pauses it.
+
+She opens an old personal archive.
+
+A childhood video appears.
+
+A younger Mira is sitting at a kitchen table.
+
+Dev is behind the camera.
+
+YOUNG MIRA (VIDEO)
+You're late again.
+
+DEV (VIDEO)
+I know.
+
+YOUNG MIRA
+You said you'd come before dinner.
+
+DEV (VIDEO)
+And I was going to.
+
+YOUNG MIRA
+You always say that.
+
+Dev laughs gently.
+
+DEV (VIDEO)
+Then I'll make it up to you.
+
+The video ends.
+
+Present-day Mira closes it.
+
+She looks at the recording device.
+
+MIRA
+You always said that.
+
+She places the device down.
+
+No music.
+
+The quiet is intentional.
+
+
+SCENE 08 — THE SOURCE
+35:00–40:00
+
+LOCATION: Command room.
+
+Mira presents her analysis.
+
+MIRA
+The transmission is not originating from the Kestrel array.
+
+She displays a three-dimensional orbital visualization.
+
+An old object appears near a distant orbital path.
+
+MIRA
+The signal is being relayed through an old Asterion communications node.
+
+ISHAN
+Where?
+
+MIRA
+We have an approximate source location. The signal is weak, but consistent.
+
+HANA
+Can we establish contact?
+
+MIRA
+Possibly.
+
+HANA
+What would that require?
+
+MIRA
+A short-range survey mission using the station rover.
+
+Hana studies the visualization.
+
+HANA
+The equipment is old.
+
+MIRA
+So is the signal.
+
+HANA
+We have a limited crew.
+
+MIRA
+I'm not asking for a rescue operation.
+
+HANA
+You are asking me to authorize a mission to investigate a spacecraft declared lost twenty-two years ago.
+
+MIRA
+Yes.
+
+Hana looks at the orbital image.
+
+HANA
+I need a risk assessment.
+
+MIRA
+You'll have it in an hour.
+
+Hana dismisses the meeting.
+
+As Mira exits, Hana remains staring at the Asterion image.
+
+
+SEQUENCE 05 — THE SURFACE
+40:00–50:00
+SCENE 09 — LEAVING KESTREL
+40:00–45:00
+
+LOCATION: Lunar exterior.
+
+Two lunar rovers move across the grey terrain.
+
+The camera follows from a distance.
+
+The station slowly disappears behind a ridge.
+
+Inside the rover, Mira examines navigation data.
+
+Ishan pilots.
+
+ISHAN
+You know, most people spend their first week learning where the coffee machine is.
+
+MIRA
+I found it.
+
+ISHAN
+You found the emergency power cabinet.
+
+MIRA
+It was beside the coffee machine.
+
+ISHAN
+That's not the same thing.
+
+She almost smiles.
+
+A communications tone sounds.
+
+ORA (RADIO)
+Signal strength increasing.
+
+Mira looks at the instrument display.
+
+MIRA
+We're close.
+
+ISHAN
+How close?
+
+MIRA
+Closer than yesterday.
+
+ISHAN
+Very precise.
+
+The rover passes through the shadow of a tall ridge.
+
+The environment becomes darker.
+
+Headlights illuminate the ground.
+
+CAMERA:
+
+Aerial establishing shot.
+
+Long tracking shot across the lunar terrain.
+
+Interior close-ups of gloved hands and navigation displays.
+
+Wide composition of the two small rovers against a massive crater wall.
+
+
+SCENE 10 — THE OLD LANDER
+45:00–50:00
+
+LOCATION: Abandoned lunar research site.
+
+The rover stops.
+
+A partially buried structure is visible in the distance.
+
+Mira steps outside.
+
+The camera slowly reveals an old communications lander.
+
+Its exterior is worn.
+
+A faded mission emblem remains visible.
+
+ASTERION.
+
+MIRA
+This is it.
+
+Ishan approaches.
+
+ISHAN
+Doesn't look like much.
+
+Mira brushes dust from the mission emblem.
+
+MIRA
+It wasn't supposed to be permanent.
+
+They inspect the external structure.
+
+A small status light flashes.
+
+ISHAN
+That's interesting.
+
+MIRA
+What?
+
+ISHAN
+The auxiliary power system is still active.
+
+MIRA
+After twenty-two years?
+
+ISHAN
+Apparently.
+
+The two look at the lander.
+
+Inside, a faint signal repeats.
+
+Three pulses.
+
+Pause.
+
+Three pulses.
+
+MIRA
+It's waiting for a connection.
+
+ISHAN
+You think it knows we're here?
+
+MIRA
+No.
+
+A pause.
+
+MIRA
+But something designed it to respond.
+
+
+SEQUENCE 06 — THE ARCHIVE
+50:00–60:00
+SCENE 11 — RECOVERY
+50:00–55:00
+
+LOCATION: Inside the lander.
+
+The camera enters through a narrow passage.
+
+Dust covers the interior.
+
+A small collection of old equipment remains mounted to the walls.
+
+Mira activates the terminal.
+
+An archive directory appears.
+
+ORA (RADIO)
+Local archive detected.
+
+MIRA
+Connect through the original interface.
+
+The system responds.
+
+A list of mission files appears.
+
+Some are readable.
+
+Others are damaged.
+
+ISHAN
+We have access.
+
+MIRA
+Not everything.
+
+She examines the archive.
+
+A file appears.
+
+FINAL_PERSONAL_LOG.
+
+Mira hesitates.
+
+ISHAN
+Do you want me to leave?
+
+MIRA
+No.
+
+She opens it.
+
+A video image appears.
+
+Dev sits inside a spacecraft cabin.
+
+He looks tired.
+
+DEV (VIDEO)
+Personal record. Dev Sen. Asterion mission.
+
+He looks toward the camera.
+
+DEV
+I don't know whether this will ever reach Earth.
+
+He pauses.
+
+DEV
+The official report will probably say the mission ended because of a technical failure.
+
+He looks down.
+
+DEV
+That isn't exactly what happened.
+
+The video freezes.
+
+A corrupted-data warning appears.
+
+ORA (RADIO)
+Archive segment incomplete.
+
+MIRA
+Can you reconstruct it?
+
+ORA
+Insufficient data.
+
+Mira looks frustrated.
+
+MIRA
+There has to be another copy.
+
+She finds a secondary folder.
+
+Its access is locked.
+
+
+SCENE 12 — THE MIDPOINT REVELATION
+55:00–60:00
+
+LOCATION: Inside the lander.
+
+Mira connects her station credentials.
+
+The archive opens.
+
+A mission diagram appears.
+
+Asterion had not been operating alone.
+
+A second navigation system had been connected to the mission.
+
+Mira studies the diagram.
+
+MIRA
+Ishan.
+
+He moves closer.
+
+ISHAN
+What?
+
+MIRA
+Look at this.
+
+A timeline appears.
+
+The mission's final navigation correction occurred before the official communications failure.
+
+ISHAN
+So?
+
+MIRA
+The report says the correction happened afterward.
+
+ISHAN
+Could the clocks have been wrong?
+
+MIRA
+Three independent systems show the same timestamp.
+
+She opens the final transmission record.
+
+MIRA
+The public report is chronologically impossible.
+
+Ishan looks at the screen.
+
+ISHAN
+Someone changed the sequence.
+
+Mira nods.
+
+MIRA
+Someone changed what happened.
+
+A second archive file appears.
+
+It is labelled:
+
+FLIGHT_DIRECTOR_PRIVATE.
+
+Mira opens it.
+
+A voice recording begins.
+
+DEV (RECORDING)
+If you've found the private log, you already know the report is incomplete.
+
+The screen fades to black.
+
+MIDPOINT.
+
+
+SEQUENCE 07 — THE MISSING TRUTH
+60:00–70:00
+SCENE 13 — THE CONFLICT
+60:00–65:00
+
+LOCATION: Rover interior.
+
+The rovers begin their return journey.
+
+Mira has copied the available files.
+
+Neither speaks for several minutes.
+
+Finally:
+
+ISHAN
+You should tell Hana what we've found.
+
+MIRA
+I will.
+
+ISHAN
+That's not what I asked.
+
+She looks at him.
+
+ISHAN
+You're treating this like a personal investigation.
+
+MIRA
+It is personal.
+
+ISHAN
+I know.
+
+He looks out of the window.
+
+ISHAN
+But there are people whose careers were built around that mission.
+
+MIRA
+Does that make the truth less important?
+
+ISHAN
+No.
+
+He pauses.
+
+ISHAN
+It makes the consequences more complicated.
+
+Mira returns to the files.
+
+MIRA
+I don't care about protecting their careers.
+
+ISHAN
+Then make sure you're not only looking for the answer you want.
+
+Mira remains silent.
+
+
+SCENE 14 — SATO'S SECRET
+65:00–70:00
+
+LOCATION: Kestrel command room.
+
+Hana reviews Mira's findings.
+
+The mission timeline is displayed.
+
+HANA
+Where did you obtain this?
+
+MIRA
+The Asterion archive.
+
+HANA
+That archive was restricted.
+
+MIRA
+It was accessible through the original system.
+
+HANA
+You should not have opened the private flight records.
+
+MIRA
+Why?
+
+Hana closes the file.
+
+MIRA
+You knew.
+
+HANA
+I was part of the final mission review.
+
+MIRA
+Then tell me what happened.
+
+HANA
+I wasn't present during the mission.
+
+MIRA
+But you saw the original records.
+
+Hana turns toward the window.
+
+HANA
+The official report was written to simplify an incident that was far more complicated than the public could understand.
+
+MIRA
+That isn't an answer.
+
+HANA
+It was a decision made by people who believed they were protecting the program.
+
+MIRA
+They protected the program by making my father disappear from the truth?
+
+Hana looks at Mira.
+
+HANA
+I am sorry.
+
+MIRA
+That's not enough.
+
+Mira leaves.
+
+Hana remains alone.
+
+
+SEQUENCE 08 — THE COST
+70:00–80:00
+SCENE 15 — A PERSONAL HISTORY
+70:00–75:00
+
+LOCATION: Station observation module.
+
+Ishan finds Mira watching Earth.
+
+ISHAN
+I thought you'd be in the archive room.
+
+MIRA
+I needed some air.
+
+ISHAN
+There's not much of that around here.
+
+Mira looks through the window.
+
+MIRA
+When I was twelve, I waited for him to call.
+
+ISHAN
+Your father?
+
+She nods.
+
+MIRA
+They told us the mission had lost contact. Then they told us he was gone.
+
+A pause.
+
+MIRA
+For years, I thought he had simply decided that the mission mattered more.
+
+ISHAN
+You were twelve.
+
+MIRA
+That didn't stop me from believing it.
+
+Ishan sits beside her.
+
+ISHAN
+My brother worked on an orbital station. His mission was cancelled after a communication failure.
+
+Mira looks at him.
+
+ISHAN
+The report was accurate. Mostly.
+
+He pauses.
+
+ISHAN
+But nobody ever explained what the people involved actually experienced.
+
+MIRA
+Did you find out?
+
+ISHAN
+Some things.
+
+He looks toward Earth.
+
+ISHAN
+Not everything.
+
+They sit silently.
+
+
+SCENE 16 — THE COMPLETE LOG
+75:00–80:00
+
+LOCATION: Communications archive.
+
+ORA reports a new data segment.
+
+ORA
+Additional archive section reconstructed.
+
+Mira approaches the terminal.
+
+MIRA
+Play it.
+
+Dev appears again.
+
+This recording is clearer.
+
+DEV (VIDEO)
+Mission log. Final operational window.
+
+He looks directly into the camera.
+
+DEV
+We received an incorrect navigation update from the secondary relay network.
+
+A diagram appears beside him.
+
+DEV
+The correction was supposed to be applied automatically. It wasn't.
+
+He pauses.
+
+DEV
+I could have continued with the scheduled return procedure.
+
+Mira watches.
+
+DEV
+But the data we received meant that another mission could follow the same incorrect path.
+
+He looks down.
+
+DEV
+I had to decide whether to protect the mission schedule or correct the information before it was passed along.
+
+The screen displays a technical timeline.
+
+DEV
+I chose to correct it.
+
+His voice becomes quieter.
+
+DEV
+The correction worked. But the communication system did not have enough remaining capacity to transmit both the final navigation data and the personal archive.
+
+He looks directly at the camera.
+
+DEV
+I sent the operational data.
+
+A pause.
+
+DEV
+I kept the personal message here.
+
+The recording ends.
+
+Mira does not move.
+
+
+SEQUENCE 09 — DEV SEN
+80:00–90:00
+SCENE 17 — WHAT ACTUALLY HAPPENED
+80:00–85:00
+
+LOCATION: Command room.
+
+Hana, Mira and Ishan stand around a large mission reconstruction.
+
+The timeline is now complete.
+
+MIRA
+He corrected the data before the error could affect later missions.
+
+HANA
+Yes.
+
+MIRA
+And the official report said the communication failure came first.
+
+HANA
+The review board believed that publishing the unverified navigation discrepancy would create unnecessary concern.
+
+MIRA
+So they altered the record.
+
+HANA
+They simplified it.
+
+MIRA
+You keep using different words for the same thing.
+
+Hana looks down.
+
+HANA
+I voted to accept the report.
+
+A long silence.
+
+MIRA
+Why?
+
+HANA
+Because I believed the mission could not survive another public failure.
+
+MIRA
+And my father?
+
+HANA
+His final status was never confirmed. The capsule was never recovered. We had no verified evidence that he survived.
+
+Mira looks at the screen.
+
+MIRA
+You didn't know whether he was alive.
+
+HANA
+No.
+
+MIRA
+But you closed the case.
+
+HANA
+Yes.
+
+Hana does not defend herself.
+
+MIRA
+Thank you for finally saying it.
+
+
+SCENE 18 — THE PERSONAL MESSAGE
+85:00–90:00
+
+LOCATION: Mira's quarters.
+
+Mira opens the final private message.
+
+A video appears.
+
+Dev sits in front of the camera.
+
+He looks exhausted but calm.
+
+DEV (VIDEO)
+Mira.
+
+He smiles faintly.
+
+DEV
+I have recorded this message several times. Every version sounds like a speech, and I don't want it to sound like one.
+
+He pauses.
+
+DEV
+I know you probably won't remember everything I've taught you about stars or signals.
+
+He laughs quietly.
+
+DEV
+That's okay. You don't have to.
+
+He looks down.
+
+DEV
+I know I missed birthdays. I know I promised to come home more times than I actually did.
+
+A long pause.
+
+DEV
+I kept thinking there would be another opportunity.
+
+He looks directly into the camera.
+
+DEV
+I want you to know that the work mattered to me. But it was never more important than you.
+
+Mira begins to cry silently.
+
+DEV
+I don't know whether I will get another chance to say this.
+
+He takes a breath.
+
+DEV
+I'm proud of you, Mira. Not because of what you might become.
+
+He smiles.
+
+DEV
+Because you're my daughter.
+
+The recording ends.
+
+The screen goes dark.
+
+Mira does not immediately close the file.
+
+No music.
+
+Only the low hum of the station.
+
+
+SEQUENCE 10 — THE FINAL WINDOW
+90:00–100:00
+SCENE 19 — THE DECOMMISSIONING CLOCK
+90:00–95:00
+
+LOCATION: Command room.
+
+An alert appears.
+
+ORA
+Attention. Scheduled decommissioning sequence has entered its final preparation phase.
+
+A timer appears.
+
+The station will disconnect its original communication infrastructure in several hours.
+
+ISHAN
+That's sooner than expected.
+
+HANA
+The Earth control center advanced the schedule.
+
+MIRA
+Can we transmit the archive before the array shuts down?
+
+ORA
+Available transmission capacity is limited.
+
+MIRA
+How limited?
+
+ORA
+One complete archive transmission or a reduced selection of multiple files.
+
+A list appears:
+
+Asterion technical records.
+Navigation correction data.
+Personal crew recordings.
+Private family archive.
+ISHAN
+We can send the mission data.
+
+MIRA
+And the personal archive?
+
+ORA
+Insufficient transmission capacity for all available files during the current communications window.
+
+Mira stares at the list.
+
+HANA
+The technical archive is the priority.
+
+MIRA
+I know.
+
+HANA
+Then we send it.
+
+MIRA
+I need to verify the final data first.
+
+
+SCENE 20 — THE SYSTEM FAILURE
+95:00–100:00
+
+LOCATION: Main equipment corridor.
+
+A warning tone sounds.
+
+Several station lights flicker.
+
+ORA
+Communications subsystem instability detected.
+
+Ishan checks the maintenance display.
+
+ISHAN
+The original array isn't responding to the new power allocation.
+
+MIRA
+Can you restore the previous configuration?
+
+ISHAN
+Not without interrupting other systems.
+
+Hana enters.
+
+HANA
+Options?
+
+ISHAN
+We stabilize the essential station systems first. The antenna can wait.
+
+MIRA
+We don't have much time.
+
+HANA
+The station comes first.
+
+Mira looks at the countdown.
+
+MIRA
+The data has waited twenty-two years.
+
+HANA
+And it can wait until the station is stable.
+
+ISHAN
+I agree with Hana.
+
+Mira looks at him.
+
+ISHAN
+We can't send a message from a system that isn't functioning.
+
+The three begin coordinating the restoration of the station's communication infrastructure.
+
+VISUAL DIRECTION:
+
+No action-movie-style explosions.
+
+Show the complexity of an old research station.
+
+Indicator lights change.
+
+Technicians move through corridors.
+
+The exterior antenna slowly stops moving.
+
+The camera cuts between the station, the lunar landscape and the distant Earth.
+
+The music gradually builds.
+
+
+SEQUENCE 11 — THE CHOICE
+100:00–110:00
+SCENE 21 — THE ARRAY
+100:00–105:00
+
+LOCATION: Communications control room.
+
+The station is stable again.
+
+The communications window is narrowing.
+
+The Asterion archive appears on the main display.
+
+ORA
+Original array available for one final transmission sequence.
+
+HANA
+Proceed with the technical archive.
+
+Mira does not respond.
+
+HANA
+Dr. Sen?
+
+MIRA
+I want the full technical record, including the original chronology.
+
+HANA
+Agreed.
+
+MIRA
+And the private recordings should remain separate.
+
+Ishan looks at her.
+
+ISHAN
+You don't want to send them?
+
+MIRA
+They weren't made for the public.
+
+She selects the mission data.
+
+MIRA
+The world deserves to know what happened to the mission.
+
+She selects the personal archive and marks it PRIVATE.
+
+MIRA
+But they don't need to hear everything he ever said to me.
+
+ORA
+Transmission package prepared.
+
+HANA
+Verify the archive.
+
+Mira reviews the data.
+
+The sequence is complete.
+
+MIRA
+Verified.
+
+HANA
+Send it.
+
+
+SCENE 22 — THE TRANSMISSION
+105:00–110:00
+
+LOCATION: Communications room and lunar exterior.
+
+The antenna slowly aligns with Earth.
+
+The indicator turns green.
+
+ORA
+Transmission beginning.
+
+A thin line appears on the display.
+
+Data begins moving.
+
+The room is illuminated by the display.
+
+SOUND DESIGN:
+
+A low mechanical vibration.
+
+A slow musical build.
+
+No excessive electronic sound effects.
+
+ORA
+Transmission complete.
+
+Silence.
+
+ISHAN
+That's it?
+
+MIRA
+That's it.
+
+HANA
+Earth has the original records now.
+
+Mira looks at the personal recording still stored locally.
+
+MIRA
+Yes.
+
+A new message appears.
+
+TRANSMISSION RECEIVED — EARTH ARCHIVE.
+
+Mira looks through the window.
+
+The Moon's horizon is visible.
+
+MIRA
+He finally came home.
+
+Ishan looks at her.
+
+ISHAN
+In a way.
+
+Mira closes the archive.
+
+
+SEQUENCE 12 — THE QUIET BETWEEN STARS
+110:00–120:00
+SCENE 23 — THE LAST DAY
+110:00–115:00
+
+LOCATION: Kestrel observation module.
+
+Several days later.
+
+The station is preparing for decommissioning.
+
+Equipment has been packed.
+
+A few systems remain active.
+
+Mira stands near the window.
+
+A message arrives from Earth.
+
+The mission review board has acknowledged receipt of the original records.
+
+Hana enters.
+
+HANA
+The initial review is complete.
+
+MIRA
+And?
+
+HANA
+They've confirmed that the original report omitted critical information.
+
+MIRA
+Will they publish the corrected report?
+
+HANA
+Yes.
+
+Hana pauses.
+
+HANA
+It should have happened years ago.
+
+Mira nods.
+
+HANA
+I'm submitting my own statement.
+
+MIRA
+You don't have to tell me.
+
+HANA
+I know.
+
+Hana looks at Earth.
+
+HANA
+But I should have said something earlier.
+
+Mira turns toward her.
+
+MIRA
+Then say it now.
+
+Hana nods.
+
+She exits.
+
+Mira remains at the window.
+
+
+SCENE 24 — A MESSAGE TO TOMORROW
+115:00–120:00
+
+LOCATION: Lunar exterior and Mira's quarters.
+
+The camera begins outside Kestrel.
+
+The station is quiet.
+
+The Earth hangs above the Moon.
+
+Inside Mira's quarters, she plays the personal recording one final time.
+
+Dev appears.
+
+DEV (VIDEO)
+I'm proud of you, Mira.
+
+She pauses the recording.
+
+She doesn't replay it.
+
+She opens a new personal recording.
+
+MIRA
+Personal message. Mira Sen.
+
+A moment of silence.
+
+MIRA
+I found the archive.
+
+She looks toward the camera.
+
+MIRA
+The report was wrong. You were right about the mission.
+
+She pauses.
+
+MIRA
+I spent a long time thinking I needed an explanation.
+
+She looks out of the window.
+
+MIRA
+I think I just needed to hear your voice.
+
+She smiles slightly.
+
+MIRA
+I hope you knew I was listening.
+
+She stops recording.
+
+The screen turns black.
+
+EXT. KESTREL STATION
+
+The lunar sunrise begins.
+
+A thin band of sunlight touches the horizon.
+
+The camera slowly rises.
+
+Kestrel becomes smaller.
+
+The Earth remains in the distance.
+
+FINAL MUSIC:
+
+A gentle orchestral theme begins.
+
+A piano melody returns from the opening scene, now accompanied by strings.
+
+The music grows slowly.
+
+The camera continues pulling away until the station is a small point on the lunar surface.
+
+FADE TO BLACK.
+
+Text appears:
+
+Somewhere between what we remember and what we can prove, the truth remains.
+
+The music fades.
+
+A final audio pulse.
+
+Three short notes.
+
+Pause.
+
+Three short notes.
+
+END.
+
+
+PART III — PRODUCTION DIRECTION
+4. VISUAL LANGUAGE
+Maintain one consistent visual identity throughout the film.
+
+Lunar exterior
+Physically believable lunar surface.
+Fine grey regolith.
+Deep black shadows.
+Earth visible in distant compositions.
+Minimal atmospheric effects on the exposed surface.
+Detailed footprints and rover tracks.
+Realistic sunlight and shadow boundaries.
+Kestrel interior
+Functional industrial architecture.
+Curved observation windows.
+Dark metal walls.
+Subtle blue-white interface lighting.
+Practical control panels.
+Realistic wear and maintenance marks.
+Consistent geography between connected rooms.
+Asterion lander
+Older engineering design.
+Worn metallic surfaces.
+Faded mission symbols.
+Dust accumulation.
+Small status lights.
+Old physical controls alongside digital systems.
+5. CAMERA LANGUAGE
+Use these guidelines consistently:
+
+Mira: Close-ups, restrained push-ins and symmetrical compositions. Gradually use wider and more open framing as she accepts the truth.
+
+Ishan: Medium shots, tracking shots and two-person compositions. His presence should feel natural rather than overly dramatic.
+
+Hana: Stable compositions, wider lenses and deliberate camera placement. Her scenes should communicate authority and restraint.
+
+Dev's recordings: Static or minimally moving camera. Preserve the feeling that these are authentic recordings from another time.
+
+Space environments: Wide compositions, slow movement and long visual holds. Make the station feel small compared with the Moon.
+
+6. MUSIC MAP
+Timeline
+Musical direction
+00–10
+Minimal electronic ambience
+10–20
+Restrained atmospheric tension
+20–30
+Subtle mystery theme
+30–40
+Introspective electronic textures
+40–50
+Exploration and isolation
+50–60
+Emotional piano and strings
+60–70
+Uncertainty and tension
+70–80
+Low orchestral suspense
+80–90
+Intimate emotional score
+90–100
+Escalating rhythmic tension
+100–110
+Emotional cinematic climax
+110–120
+Full orchestral resolution
+Music should never overpower dialogue.
+
+Use silence deliberately in Scenes 02, 06, 18 and 24.
+
+7. CHARACTER CONTINUITY RULES
+The visual generation system must preserve:
+
+Mira's exact facial structure, hair, clothing and proportions.
+Ishan's facial appearance, uniform and equipment.
+Hana's age appearance, hairstyle and uniform.
+Dev's appearance across all archived recordings.
+Consistent voice identities.
+Consistent station architecture.
+The same lunar landscape geography.
+Never regenerate a character with a different face between scenes.
+
+8. AUDIO DIRECTION
+Generate distinct voices:
+
+Mira: Female, adult, calm, intelligent, measured speech. Gradually more emotionally expressive.
+
+Ishan: Male, adult, conversational, slightly warm, naturally humorous.
+
+Hana: Female, mature, composed, authoritative, restrained.
+
+ORA: Neutral synthetic voice, precise diction, minimal emotional inflection.
+
+Dev: Male, mature, thoughtful, gentle conversational delivery.
+
+All voices must have natural pauses, correct pronunciation and scene-appropriate emotional delivery.
+
+9. NON-NEGOTIABLE STORY CONTINUITY
+Asterion disappeared twenty-two years before the present-day events.
+Mira was twelve when her father disappeared.
+The original signal always uses the same three-pulse pattern.
+The archive has incomplete and complete sections.
+The official report's chronology is contradicted by the original logs.
+Dev's private family recording is separate from the operational mission archive.
+Mira never receives proof that her father survived.
+The film must not introduce supernatural explanations.
+The final transmission contains the original operational evidence.
+Mira deliberately keeps her father's private message private.
+10. FINAL RENDERING INSTRUCTIONS
+Create every scene in the screenplay as an individual production unit.
+
+For each scene, generate:
+
+Complete 3D environment.
+Correct characters.
+Character animation.
+Camera choreography.
+Lighting.
+Dialogue audio.
+Lip synchronization.
+Background music.
+Sound effects.
+Subtitles.
+Exact scene duration.
+Opening and closing transitions.
+Render scenes individually and assemble them in chronological order.
+
+The target finished runtime is 120 minutes.
+
+No skipped scenes, unexplained transitions, inconsistent characters or missing dialogue.
+
+The final film must retain the quiet, thoughtful atmosphere of the screenplay. Do not turn it into an action movie simply to make the visuals more exciting.
+
+FINAL DIRECTOR'S INTENTION:
+
+This film is not ultimately about discovering a mysterious signal.
+
+It is about a daughter discovering that the truth of her father's final decision is different from the story she spent her life believing.
+
+The mystery drives the film. The relationship gives it meaning.

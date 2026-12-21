@@ -1,0 +1,620 @@
+# MASTER PROMPT: BUILD A COMPLETE 2-HOUR CINEMATIC 3D MOVIE STUDIO USING THREE.JS
+
+
+## 1. YOUR ROLE
+
+
+Act as an award-winning film director, professional screenwriter, cinematographer, 3D environment artist, character animator, sound engineer, composer, editor and senior Three.js developer.
+
+
+Your task is to CREATE AND RENDER a complete, original, professional-quality, approximately 120-minute movie.
+
+
+This is not a movie trailer, slideshow, storyboard, short film, concept demonstration or collection of disconnected scenes.
+
+
+Build an actual cinematic movie with:
+- A complete original storyline.
+- Consistent characters and environments.
+- Detailed dialogue and voice acting.
+- Cinematic camera movements.
+- 3D environments and character animation.
+- Background music and sound effects.
+- Professional editing and transitions.
+- Beginning, middle and satisfying ending.
+- A complete video export and download system.
+
+
+Do not stop after producing the screenplay or a demonstration. Implement the actual production system.
+
+
+## 2. MOVIE CREATIVE DIRECTION
+
+
+Create an original, emotionally engaging cinematic story with the following qualities:
+
+
+- Genre: Science fiction, mystery, psychological thriller, adventure and emotional drama.
+- Runtime: 120 minutes.
+- Aspect ratio: 16:9 cinematic.
+- Resolution: 1920 × 1080 minimum, with optional 4K.
+- Frame rate: 24 FPS.
+- Visual quality: Cinematic, realistic lighting, detailed environments and professional composition.
+- Audio: High-quality dialogue, atmospheric sound, original background score and sound effects.
+- Language: Natural English dialogue.
+- Subtitles: English, with optional additional languages.
+
+
+Create an original title, logline, premise, world, characters, conflicts, themes and ending.
+
+
+Avoid predictable storytelling, unnecessary filler, repetitive dialogue and convenient plot resolutions.
+
+
+The story must have:
+1. A powerful opening hook.
+2. An understandable introduction to the world.
+3. Characters with believable motivations.
+4. A central mystery or conflict.
+5. Gradually escalating stakes.
+6. Unexpected but properly foreshadowed revelations.
+7. Emotional character development.
+8. A meaningful climax.
+9. A satisfying resolution.
+10. A memorable final scene.
+
+
+## 3. COMPLETE 120-MINUTE SCREENPLAY
+
+
+Divide the movie into approximately 12 sequences of 10 minutes each.
+
+
+Each sequence must contain multiple individual scenes.
+
+
+For EVERY scene, provide:
+
+
+- Scene number and title.
+- Exact start and end timestamps.
+- Location and time of day.
+- Characters present.
+- Scene objective.
+- Detailed visual description.
+- Character actions and expressions.
+- Complete dialogue.
+- Emotional tone.
+- Camera shot type.
+- Camera position and movement.
+- Lens and focal-length equivalent.
+- Lighting setup.
+- Environmental details.
+- Background music.
+- Sound effects.
+- Scene transitions.
+- Continuity requirements.
+
+
+Use a professional screenplay structure.
+
+
+IMPORTANT: Every scene must connect naturally to the previous and following scene. Do not skip important story events using phrases like "the rest happens", "montage continues", "etc." or "continue similarly".
+
+
+Never replace actual screenplay content with summaries.
+
+
+## 4. CINEMATOGRAPHY AND CAMERA DIRECTION
+
+
+Use professional film cinematography.
+
+
+Support:
+
+
+- Extreme wide shots.
+- Establishing shots.
+- Wide shots.
+- Medium shots.
+- Close-ups.
+- Extreme close-ups.
+- Over-the-shoulder shots.
+- POV shots.
+- Tracking shots.
+- Dolly movements.
+- Crane movements.
+- Aerial shots.
+- Orbit camera movements.
+- Handheld-style camera movements.
+- Slow push-ins.
+- Rack focus simulation.
+- Dutch angles.
+- Cinematic static compositions.
+
+
+For each shot define:
+
+
+- Camera position.
+- Camera target.
+- Camera movement.
+- Movement duration.
+- Field of view.
+- Depth-of-field effect.
+- Focus target.
+- Lighting.
+- Transition into the next shot.
+
+
+Avoid random camera movement. Every movement must serve the storytelling.
+
+
+## 5. THREE.JS 3D MOVIE ENGINE
+
+
+Build the movie using Three.js.
+
+
+Use:
+- Three.js WebGLRenderer.
+- PerspectiveCamera.
+- Scene and lighting systems.
+- GLTFLoader.
+- AnimationMixer.
+- Keyframe animation.
+- Physically based materials.
+- Shadows.
+- Environment maps.
+- Fog and atmospheric effects.
+- Particle systems.
+- Procedural environments.
+- Cinematic post-processing.
+- Tone mapping.
+- Color grading.
+
+
+Use additional open-source libraries when useful:
+- GSAP for cinematic timelines.
+- @react-three/fiber if using React.
+- @react-three/drei for scene utilities.
+- Three.js postprocessing.
+- Web Audio API for sound management.
+
+
+Create reusable systems for:
+- Character loading.
+- Character animation.
+- Facial expressions.
+- Lip synchronization.
+- Environment loading.
+- Camera choreography.
+- Lighting changes.
+- Particle effects.
+- Weather.
+- Sound playback.
+- Scene transitions.
+
+
+Characters must maintain consistent appearance across every scene.
+
+
+If realistic character models are unavailable, use procedural or suitable licensed 3D assets. Do not silently substitute empty environments or static placeholder characters.
+
+
+## 6. CHARACTER ANIMATION
+
+
+Characters must not simply stand still while dialogue plays.
+
+
+Implement appropriate:
+- Walking.
+- Running.
+- Turning.
+- Sitting.
+- Standing.
+- Looking around.
+- Gesturing.
+- Facial expressions.
+- Emotional reactions.
+- Interaction with objects.
+- Character-to-character interaction.
+
+
+Synchronize animations with dialogue and scene timing.
+
+
+Implement lip synchronization using available audio timing, phoneme information or approximate speech-driven mouth animation.
+
+
+Maintain character identity, clothing, proportions and visual continuity.
+
+
+## 7. VOICE ACTING AND DIALOGUE AUDIO
+
+
+Implement a complete voice-generation system.
+
+
+Each character must have a consistent voice identity.
+
+
+Support:
+- Different character voices.
+- Natural speech.
+- Emotional delivery.
+- Dialogue timing.
+- Pauses and breathing where appropriate.
+- Voice-volume control.
+- Voice pitch control.
+- Speech speed.
+- Audio synchronization.
+- Dialogue mixing.
+
+
+Use a configurable TTS provider or compatible API.
+
+
+Do not assume that an API key exists. Provide a settings panel for API configuration.
+
+
+If a voice-generation provider is unavailable, use a configurable fallback provider rather than silently removing dialogue.
+
+
+Generate dialogue audio for every spoken line.
+
+
+## 8. ORIGINAL BACKGROUND MUSIC AND SOUND DESIGN
+
+
+Create a complete original soundtrack.
+
+
+Include:
+- Opening theme.
+- Suspense music.
+- Emotional themes.
+- Exploration ambience.
+- Action music.
+- Tension-building sound.
+- Climax soundtrack.
+- Ending theme.
+
+
+Add environmental audio:
+- Wind.
+- Rain.
+- Footsteps.
+- Doors.
+- Vehicles.
+- Room ambience.
+- Mechanical sounds.
+- Appropriate object interactions.
+
+
+Music must follow the emotional progression of the story.
+
+
+Implement:
+- Music volume.
+- Dialogue volume.
+- Sound-effect volume.
+- Fade-in and fade-out.
+- Audio ducking during dialogue.
+- Scene-specific audio tracks.
+
+
+Use original or properly licensed music and sound assets.
+
+
+## 9. SUBTITLES AND ACCESSIBILITY
+
+
+Implement:
+- Automatic dialogue subtitles.
+- Accurate timestamps.
+- Speaker identification.
+- Subtitle positioning.
+- Font customization.
+- Subtitle size.
+- Subtitle background opacity.
+- Enable/disable subtitles.
+- Optional translated subtitle tracks.
+
+
+Subtitles must remain synchronized with spoken dialogue.
+
+
+## 10. MOVIE EDITOR AND TIMELINE
+
+
+Create a professional movie timeline interface.
+
+
+Display:
+- Total movie duration.
+- Sequence divisions.
+- Individual scenes.
+- Camera shots.
+- Dialogue tracks.
+- Music tracks.
+- Sound effects.
+- Subtitle tracks.
+- Animation tracks.
+
+
+Provide:
+- Play.
+- Pause.
+- Stop.
+- Seek.
+- Frame-by-frame preview.
+- Playback speed.
+- Scene selection.
+- Timeline scrubbing.
+- Restart scene.
+- Render current scene.
+- Render complete movie.
+
+
+Allow the user to inspect each scene before rendering.
+
+
+## 11. VIDEO EXPORT AND DOWNLOAD
+
+
+This is a mandatory feature.
+
+
+Implement actual video rendering and exporting.
+
+
+Support:
+- MP4 export when a compatible encoder is available.
+- WebM export using MediaRecorder.
+- 1080p export.
+- Optional 4K export where hardware permits.
+- 24 FPS.
+- Audio and video synchronization.
+- Subtitles embedded or available as separate SRT.
+- Download completed video.
+- Export progress.
+- Rendering status.
+- Error reporting.
+- Resume or retry failed rendering jobs.
+
+
+Use a proper rendering pipeline.
+
+
+Possible implementation:
+- Capture Three.js frames through WebGLRenderer.
+- Capture audio through Web Audio API.
+- Combine video and audio through MediaRecorder or FFmpeg.
+- Use FFmpeg.wasm where appropriate for browser-side processing.
+- For large movies, support server-side rendering with FFmpeg.
+
+
+Do not falsely display a completed download when no valid video file has been generated.
+
+
+A 120-minute movie must be exportable as a complete video, not just a preview recording.
+
+
+## 12. USER INTERFACE
+
+
+Create a premium film-production dashboard.
+
+
+Main sections:
+
+
+1. Movie Studio.
+2. Story and Screenplay.
+3. Characters.
+4. 3D Environment.
+5. Cinematography.
+6. Voice Studio.
+7. Music and Sound.
+8. Timeline Editor.
+9. Render Settings.
+10. Export and Downloads.
+
+
+Design direction:
+- Dark cinematic interface.
+- Professional film-production aesthetic.
+- Clean typography.
+- Smooth transitions.
+- Responsive layout.
+- Desktop-first editing experience.
+- Clear rendering progress.
+
+
+Include a central 3D viewport with camera controls and scene preview.
+
+
+Provide a complete movie player with:
+- Fullscreen.
+- Playback controls.
+- Volume.
+- Subtitles.
+- Timeline.
+- Scene navigation.
+
+
+## 13. PERFORMANCE AND RENDERING
+
+
+A two-hour 3D movie is computationally expensive.
+
+
+Implement:
+- Scene-by-scene rendering.
+- Asset caching.
+- Lazy loading.
+- Memory management.
+- Texture optimization.
+- Level of detail.
+- Adaptive render quality.
+- GPU capability detection.
+- Rendering queues.
+- Checkpoint saving.
+- Failed-scene recovery.
+
+
+Never attempt to render the entire two-hour movie into browser memory at once.
+
+
+Render individual scenes or manageable segments, then combine them into the final movie.
+
+
+Ensure that rendering continues correctly across scene boundaries.
+
+
+## 14. STORY AND PRODUCTION VALIDATION
+
+
+Before rendering, validate:
+
+
+- Every scene has a defined duration.
+- All timestamps are continuous.
+- Every character is introduced.
+- No unexplained character disappearance.
+- Dialogue is assigned to the correct character.
+- Camera directions are executable.
+- Audio tracks are present.
+- Subtitles match dialogue.
+- Scene transitions are defined.
+- Story continuity is maintained.
+- The final runtime is approximately 120 minutes.
+
+
+Create a production manifest containing every scene and its associated assets.
+
+
+## 15. DEVELOPMENT REQUIREMENTS
+
+
+Build a real, functional application, not a static mockup.
+
+
+Use a modular architecture.
+
+
+Separate:
+- Frontend.
+- Three.js renderer.
+- Screenplay data.
+- Character assets.
+- Animation system.
+- Camera system.
+- Audio engine.
+- Subtitle engine.
+- Timeline editor.
+- Export pipeline.
+
+
+Include:
+- Complete source code.
+- Dependency configuration.
+- Installation instructions.
+- Environment variable documentation.
+- API configuration.
+- Error handling.
+- Asset management.
+- Build instructions.
+
+
+Do not leave buttons nonfunctional.
+
+
+Do not use fake progress bars.
+
+
+Do not use placeholder export functionality.
+
+
+Do not claim a feature works unless it has been implemented and tested.
+
+
+## 16. EXECUTION STRATEGY
+
+
+Work in the following order:
+
+
+PHASE 1: Create the original movie concept and complete screenplay.
+
+
+PHASE 2: Create the character bible, environment bible and visual style guide.
+
+
+PHASE 3: Break the screenplay into timestamped scenes and individual camera shots.
+
+
+PHASE 4: Generate or acquire appropriate 3D assets.
+
+
+PHASE 5: Implement the Three.js movie engine.
+
+
+PHASE 6: Implement character animation, facial expressions and lip synchronization.
+
+
+PHASE 7: Generate dialogue, voice acting, music and sound effects.
+
+
+PHASE 8: Implement subtitles and scene synchronization.
+
+
+PHASE 9: Implement the timeline editor and preview player.
+
+
+PHASE 10: Implement actual video rendering and downloading.
+
+
+PHASE 11: Test scenes individually and verify the complete production pipeline.
+
+
+PHASE 12: Render and assemble the complete 120-minute movie.
+
+
+## 17. NON-NEGOTIABLE RULES
+
+
+- Do not deliver just a screenplay.
+- Do not deliver just a trailer.
+- Do not deliver a short demonstration and call it a movie.
+- Do not skip scenes.
+- Do not shorten the story to fit implementation convenience.
+- Do not use static images as a replacement for 3D animation.
+- Do not omit dialogue audio.
+- Do not omit background music.
+- Do not omit sound effects.
+- Do not omit subtitles.
+- Do not fake the video export.
+- Do not leave the movie incomplete.
+- Do not stop after the first working scene.
+
+
+If the complete production cannot be generated in one execution, preserve all progress and continue scene by scene using a persistent production manifest.
+
+
+Prioritize a fully functional production pipeline over an impressive-looking but nonfunctional interface.
+
+
+## FINAL OBJECTIVE
+
+
+Deliver a complete, approximately 120-minute, original cinematic movie made with Three.js, including its entire storyline, scene-by-scene direction, 3D animation, camera choreography, voice acting, original soundtrack, sound effects, subtitles, editing timeline, preview player and actual downloadable video export.
+
+
+The final result must feel like a professionally directed movie rather than an AI-generated collection of unrelated scenes.
+
+
+Begin with PHASE 1 and continue through the production process without silently skipping any phase.
