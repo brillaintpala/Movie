@@ -2,59 +2,53 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#080b11" />
-  <meta name="description" content="Watch One Last Frame — an original stickman adventure animated with Three.js." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#080812" />
+  <meta name="description" content="SIGIL//BREAK — an original two-minute 2D stickman magic duel." />
   <link rel="stylesheet" href="./src/style.css" />
-  <title>ONE LAST FRAME — A Stickman Story</title>
+  <title>SIGIL//BREAK — Last Cast</title>
 </head>
 <body>
   <div class="app-shell">
     <header class="topbar">
-      <a class="brand" href="#" aria-label="One Last Frame home"><span class="brand-mark">✎</span><span>FRAME ZERO <i>STUDIO</i></span></a>
-      <div class="top-meta"><span class="live-dot"></span> 120-MINUTE STORY TIMELINE <span class="meta-divider"></span> PROCEDURAL ANIMATIC</div>
-      <a class="script-link" href="./Stickman%20Story.txt" target="_blank" rel="noreferrer">STORY FILE <span>↗</span></a>
+      <a class="brand" href="#"><span class="brand-mark">✦</span><span>FRAME ZERO <i>ANIMATION</i></span></a>
+      <div class="top-meta"><span class="live-dot"></span> ORIGINAL 2D ACTION SHORT <span class="meta-divider"></span> 24 FPS</div>
+      <a class="script-link" href="./Last%20Cast%20Story.txt" target="_blank" rel="noreferrer">STORY + BEATS ↗</a>
     </header>
-
     <main>
       <section class="intro">
-        <div class="eyebrow"><span>ORIGINAL STICKMAN ADVENTURE</span><span class="eyebrow-line"></span><span>FRAME 0001 · THE DRAWN WORLD</span></div>
-        <h1>ONE LAST <em>FRAME</em></h1>
-        <p class="tagline">He has one frame left. <span>He’s not going quietly.</span></p>
+        <div class="eyebrow"><span>MAGIC · MIRRORS · MAYHEM</span><span class="eyebrow-line"></span><span>AN ORIGINAL STICK-FIGHT SHORT</span></div>
+        <h1>SIGIL<span>//</span><em>BREAK</em></h1>
+        <p class="tagline">Every spell has a cost. <span>Every punch has a point.</span></p>
       </section>
-
-      <section class="player-wrap" aria-label="Movie preview player">
+      <section class="player-wrap" aria-label="SIGIL BREAK animation player">
         <div class="screen" id="screen">
-          <canvas id="film-canvas" aria-label="Animated Three.js stickman adventure preview"></canvas>
+          <canvas id="film-canvas" aria-label="Two-dimensional animated stickman magic fight"></canvas>
           <div class="screen-vignette"></div>
-          <div class="screen-top"><span class="scene-kicker" id="scene-kicker">SCENE 01 / FRAME ZERO</span><span class="screen-time" id="screen-time">00:00:00</span></div>
-          <div class="film-copy" id="film-copy"><span class="copy-rule"></span><div id="copy-overline">FRAME 0001 · NO FLOOR</div><h2 id="copy-title">He falls out of the story.</h2><p id="copy-line">The red line is drawing something behind him.</p></div>
-          <div class="subtitle" id="subtitle" aria-live="polite"></div>
-          <div class="center-play" id="center-play"><button id="big-play" aria-label="Play movie preview">▶</button><span>PLAY FILM PREVIEW</span></div>
-          <div class="sound-indicator"><span class="sound-bars"><i></i><i></i><i></i><i></i></span> ORIGINAL AMBIENCE</div>
+          <div class="screen-top"><span class="scene-kicker" id="scene-kicker">01 / THE LAST INCH</span><span class="screen-time" id="screen-time">00:00</span></div>
+          <div class="subtitle" id="subtitle"></div>
+          <div class="center-play" id="center-play"><button id="big-play" aria-label="Play film">▶</button><span>PLAY THE 2-MINUTE FILM</span></div>
         </div>
         <div class="control-bar">
-          <button class="icon-button" id="play-toggle" aria-label="Play">▶</button>
-          <div class="timeline-area"><div class="timeline-labels"><span id="time-label">00:00:00</span><span>FEATURE TIMELINE · 02:00:00</span></div><input id="scrubber" type="range" min="0" max="7200" value="0" step="1" aria-label="Seek two-hour animatic timeline"><div class="sequence-ticks" id="ticks"></div></div>
-          <button class="icon-button" id="mute-toggle" aria-label="Mute sound">♫</button>
-          <button class="icon-button fullscreen-button" id="fullscreen-toggle" aria-label="Enter fullscreen" title="Full screen">⛶</button>
-          <button class="export-button" id="download"><span class="download-icon">↓</span><span><b>DOWNLOAD PREVIEW</b><small>WEBM · FIRST 2 MIN</small></span></button>
+          <button class="icon-button" id="play-toggle" aria-label="Play film">▶</button>
+          <div class="timeline-area"><div class="timeline-labels"><span id="time-label">00:00</span><span>FULL SHORT · 02:00</span></div><input id="scrubber" type="range" min="0" max="120" value="0" step="0.05" aria-label="Scrub the two-minute animation"><div class="sequence-ticks" id="ticks"></div></div>
+          <button class="icon-button" id="mute-toggle" aria-label="Mute audio">♫</button>
+          <button class="icon-button" id="fullscreen-toggle" aria-label="Enter fullscreen" title="Full screen">⛶</button>
+          <button class="export-button" id="download"><span class="download-icon">↓</span><span><b>DOWNLOAD FILM</b><small>2 MIN · WEBM</small></span></button>
         </div>
         <div class="export-status" id="export-status" aria-live="polite"></div>
       </section>
-
       <section class="below-player">
-        <div class="now-playing"><span class="pulse"></span><div><small>NOW PLAYING</small><h3 id="now-title">Frame Zero</h3></div></div>
-        <div class="story-note" id="story-note">Chalk tumbles through a white world as frames vanish beneath his feet. A red pencil appears where no hand should be.</div>
-        <div class="runtime-note"><span class="runtime-icon">◷</span><div><b>02:00:00 TIMELINE</b><small>24 screenplay scenes</small></div></div>
+        <div class="now-playing"><span class="pulse"></span><div><small>ON THIS BEAT</small><h3 id="now-title">The Last Inch</h3></div></div>
+        <div class="story-note" id="story-note">A blade stops a pixel from Aria’s throat. The arena clock has 120 seconds left.</div>
+        <div class="runtime-note"><span class="runtime-icon">◷</span><div><b>02:00 · COMPLETE</b><small>24 animated beats</small></div></div>
       </section>
-
       <section class="sequence-section">
-        <div class="section-heading"><div><span class="eyebrow-small">24 SCENES · 12 SEQUENCES · 120 MINUTES</span><h2>Twenty-four scenes. <em>One last frame.</em></h2></div><span class="sequence-count">01 <i>—</i> 24 SCENES</span></div>
+        <div class="section-heading"><div><span class="eyebrow-small">HOOK EVERY FIVE SECONDS · 24 BEATS</span><h2>Pick your <em>moment.</em></h2></div><span class="sequence-count">01 <i>—</i> 24</span></div>
         <div class="sequence-list" id="sequence-list"></div>
       </section>
     </main>
-    <footer><span>ONE LAST FRAME</span><span>120-MINUTE PROCEDURAL ANIMATIC TIMELINE · NOT A FINISHED FEATURE FILM</span><span>FRAME ZERO STUDIO · ORIGINAL STORY</span></footer>
+    <footer><span>SIGIL//BREAK</span><span>ORIGINAL 2D PROCEDURAL ANIMATION · FULL SHORT EXPORT</span><span>FRAME ZERO ANIMATION</span></footer>
   </div>
   <script type="module" src="./src/main.js"></script>
 </body>

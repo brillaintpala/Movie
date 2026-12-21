@@ -1,18 +1,17 @@
-# One Last Frame — stickman adventure animatic
+# SIGIL//BREAK — 2D stick-fight short
 
-An original Three.js stick-figure adventure and story treatment. The player maps 24 scenes to a two-hour timeline, offers scene-by-scene story notes, scrub/seek, full screen, synthesized ambience, and a WebM export of the opening two-minute preview. Three.js is vendored locally so the published GitHub Pages source can run without a backend or bare npm imports.
+A self-contained, browser-rendered two-minute stickman magic duel. Original characters Aria, Vex, and the Wisp battle through 24 five-second beats with animated poses, hand-drawn-style magic circles, mirror doubles, gravity shifts, impact frames, particles, scene captions, and a synthesized Web Audio score. This version is 2D Canvas by design; it no longer depends on Three.js.
 
-**It is not a finished two-hour film.** The 120-minute timeline is a procedural animatic schedule; its simple character motion and environments do not provide two hours of unique authored animation or recorded dialogue. The whole story arc is in [`Stickman Story.txt`](./Stickman%20Story.txt). The download button intentionally exports only the opening two minutes, not a fake feature-length render.
+**Play** runs the complete 120-second short. Use the scrubber or the beat cards to jump around, press **F** for fullscreen, or click **Download Film** to record the complete two-minute playback as a WebM. Browser recording happens in real time, so keep the tab open until it downloads. Current Chrome and Firefox support the export. No app server, AI API, external video model, or API key is used.
 
-## Run locally
+The full original beat sheet and ending are in [`Last Cast Story.txt`](./Last%20Cast%20Story.txt). Ambient music and hit stingers are synthesized locally with Web Audio; no outside audio/video assets are loaded.
+
+## Local development
 
 ```sh
 npm install
 npm run dev
+npm run build
 ```
 
-For a production bundle: `npm run build`. GitHub Pages is configured to deploy through Actions, and the source branch also includes relative paths plus the local Three.js files for branch-root hosting. The animation runs in the browser; no database, application server, AI provider, or API key is required. The ambient soundtrack is synthesized with Web Audio.
-
-## Creative approach
-
-The short-form visual hook is immediate danger, clean silhouettes, readable movement, escalating visual reversals and a clear question at each scene turn. Those are broad animation/storytelling principles, not borrowed characters or scenes. The story and cast here are original.
+GitHub Pages can serve the source directly because the app uses relative paths and browser-native Canvas/Web Audio/MediaRecorder APIs.

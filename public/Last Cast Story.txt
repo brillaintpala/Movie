@@ -1,0 +1,51 @@
+SIGIL//BREAK
+An original 2D stickman magic-fight short · 02:00 runtime
+
+THE HOOK
+A violet blade stops one pixel from Aria’s throat. A giant arena clock reads 02:00. The blade-holder, Vex, says: “You’re late.” A cyan heart beats inside the crystal floating between them. Before Aria can answer, the floor splits open.
+
+THE STORY
+Aria is a gold-lined spell-fighter. Vex is a violet masked duelist who can mirror any move Aria makes. They are fighting over a crystal that contains a tiny cyan Wisp. Aria believes Vex imprisoned it; Vex believes Aria’s aggressive magic will destroy its cage. Every spell cracks the crystal and destabilizes their arena.
+
+The first half is a stylish, escalating duel: fire glyphs, gravity flips, mirrored doubles, a near-fall, and a trap that turns out to hold the Wisp. Aria and Vex attack together, accidentally cracking the cage. When the arena starts to unzip, Aria finally stops fighting Vex. The mirror copies vanish. Vex reveals that they are Aria’s discarded shadow—the part of her torn away by the first forbidden spell. Vex has been trying to protect the Wisp, not steal it.
+
+The Wisp reveals the bigger truth: it is the living heart of the arena. A final blast will collapse their world. The former rivals combine opposite magic, opening the cage and releasing the Wisp. The arena breaks into falling platforms. Aria catches both Vex and the Wisp, then spends her last spell to rebuild the world. Vex joins her, making a shared sacrifice instead of letting Aria burn out alone.
+
+The arena returns as a bright, impossible playground. The fight is over—but the ending is a hook: a colossal third silhouette opens one eye behind the stars. Vex swears it is not their shadow. Cut to black before it speaks.
+
+CAST
+ARIA — Golden, fast and brave; her flaw is believing that more power solves every problem. She learns to listen before she casts.
+VEX — Violet, masked, precise; can mirror Aria’s movements. The apparent villain is Aria’s own discarded shadow, shaped by fear and a protective instinct.
+THE WISP — A small cyan light inside the crystal. It is not helpless cargo; it is the living heart of the arena.
+THE THIRD SHADOW — Seen only in the final shot. A sequel-sized surprise, not a resolution withheld from this short’s central conflict.
+
+24 BEATS · 5 SECONDS EACH
+00:00–00:05  THE LAST INCH — A blade stops at Aria’s throat. “You’re late.”
+00:05–00:10  FIRST BLOOD, NO BLOOD — Aria dodges; a glowing slash splits the floor.
+00:10–00:15  THE FLOOR IS LAVA — Fire glyphs erupt under both fighters.
+00:15–00:20  UP IS OPTIONAL — Gravity flips; Aria runs along a wall.
+00:20–00:25  THE COUNTERSPELL — Aria spins a fireball into a starburst of sparks.
+00:25–00:30  MIRROR MATCH — Vex multiplies into three delayed reflections.
+00:30–00:35  THE FAKE ONE — Aria shatters two copies; the real Vex hits from behind.
+00:35–00:40  THE WISP — A tiny cyan heartbeat appears inside the crystal.
+00:40–00:45  ALL GAS, NO PLAN — They attack together; Aria cracks the cage by accident.
+00:45–00:50  THE ARENA BITES BACK — Platforms rise; a huge shadow stirs behind the stars.
+00:50–00:55  NO MORE MIRRORS — Aria lowers her weapon; the copies evaporate.
+00:55–01:00  THE QUIET SPELL — She draws a blue shield, calming the crystal.
+01:00–01:05  VEX UNMASKED — The mirror comes off. Vex is Aria’s shadow.
+01:05–01:10  SAME SCAR — Their palms share the same magical crack.
+01:10–01:15  THE BIG BAD HEART — The Wisp says the crystal is the arena’s heart.
+01:15–01:20  PLAN: PUNCH THE SKY — Their combined spell strikes a fracture overhead.
+01:20–01:25  A THOUSAND TINY KNIVES — Shards rain down; a gravity well catches them.
+01:25–01:30  THE UNBREAKABLE COMBO — Vex throws Aria; Aria draws a rune midair.
+01:30–01:35  FREE FALL FINALE — The cage opens and the Wisp escapes.
+01:35–01:40  CATCH THE WORLD — Aria catches Vex and the Wisp above the collapsing floor.
+01:40–01:45  ONE LAST CAST — The rivals pour their remaining magic into a shared spell.
+01:45–01:50  WHITEOUT — All color drops to one trembling charcoal line.
+01:50–01:55  NEW GAME — The arena blooms back; the fighters immediately bicker.
+01:55–02:00  THE NEXT SHADOW — A giant eye opens behind the stars. Smash cut to black.
+
+STYLE / PRODUCTION
+A fast, readable 2D silhouette fight: gold and violet bodies against midnight blue; bright cyan and magenta spells; sharp timing, squash-and-stretch, speed lines, impact frames, magic circles, parallax pillars, and a musical stinger at every major turn. Keep the action bloodless but high-energy. Make each spell change the geometry of the arena. The WEBM export records the full two-minute playback in real time with synthesized ambience and sound effects.
+
+All characters and this story are original. The design uses broad stick-animation principles—clear poses, strong silhouettes and visual escalation—without borrowing another series’ cast, plot or assets.
