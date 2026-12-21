@@ -1,8 +1,8 @@
-# The Echo Archive — 120-minute animatic timeline
+# One Last Frame — stickman adventure animatic
 
-A browser-playable, procedurally animated Three.js story timeline for the screenplay. The player is scheduled across all 24 screenplay scenes and all 12 sequences in a 120-minute (02:00:00) timeline. Scrub to any scene or use Play to move through it. The procedural lunar station, Earth, rover, suited crew, camera movement, light changes, signal motif, and synthetic ambience make this a watchable visual animatic scaffold.
+An original Three.js stick-figure adventure and story treatment. The player maps 24 scenes to a two-hour timeline, offers scene-by-scene story notes, scrub/seek, full screen, synthesized ambience, and a WebM export of the opening two-minute preview. Three.js is vendored locally so the published GitHub Pages source can run without a backend or bare npm imports.
 
-**Important:** this is not a completed two-hour film. The current 120-minute timeline does not contain two hours of authored animation, full dialogue, voice performances, or finished scene assets. The scene cards and captions are screenplay beats, and the generated ambience is a repeated synthesized bed. Download exports only the opening two minutes as a practical WebM preview; it does not claim to render or download a feature-length movie.
+**It is not a finished two-hour film.** The 120-minute timeline is a procedural animatic schedule; its simple character motion and environments do not provide two hours of unique authored animation or recorded dialogue. The whole story arc is in [`Stickman Story.txt`](./Stickman%20Story.txt). The download button intentionally exports only the opening two minutes, not a fake feature-length render.
 
 ## Run locally
 
@@ -11,13 +11,8 @@ npm install
 npm run dev
 ```
 
-Open the URL Vite prints. Scrub the full timeline or choose one of the 24 scene cards. Click **Download Preview** to record the opening two minutes with ambient audio. Keep the tab open while it records. Current desktop Chrome and Firefox support WebM capture.
+For a production bundle: `npm run build`. GitHub Pages is configured to deploy through Actions, and the source branch also includes relative paths plus the local Three.js files for branch-root hosting. The animation runs in the browser; no database, application server, AI provider, or API key is required. The ambient soundtrack is synthesized with Web Audio.
 
-```sh
-npm run build
-npm run preview
-```
+## Creative approach
 
-## GitHub Pages
-
-The workflow in `.github/workflows/deploy-pages.yml` builds and deploys the static site on pushes or manual workflow dispatch. In repository **Settings → Pages**, choose **GitHub Actions** as the deployment source. The resulting Pages URL appears in the workflow deployment job. Vite is configured for the repository path `/Movie/`, and the screenplay is copied into the published site.
+The short-form visual hook is immediate danger, clean silhouettes, readable movement, escalating visual reversals and a clear question at each scene turn. Those are broad animation/storytelling principles, not borrowed characters or scenes. The story and cast here are original.

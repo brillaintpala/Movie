@@ -4,38 +4,38 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#080b11" />
-  <meta name="description" content="Watch The Echo Archive — a cinematic, interactive Three.js science-fiction animatic." />
+  <meta name="description" content="Watch One Last Frame — an original stickman adventure animated with Three.js." />
   <link rel="stylesheet" href="./src/style.css" />
-  <title>The Echo Archive — Lunar Film Preview</title>
+  <title>ONE LAST FRAME — A Stickman Story</title>
 </head>
 <body>
   <div class="app-shell">
     <header class="topbar">
-      <a class="brand" href="#" aria-label="The Echo Archive home"><span class="brand-mark">E</span><span>AFTERLIGHT <i>PICTURES</i></span></a>
+      <a class="brand" href="#" aria-label="One Last Frame home"><span class="brand-mark">✎</span><span>FRAME ZERO <i>STUDIO</i></span></a>
       <div class="top-meta"><span class="live-dot"></span> 120-MINUTE STORY TIMELINE <span class="meta-divider"></span> PROCEDURAL ANIMATIC</div>
-      <a class="script-link" href="./Script%20.txt" target="_blank" rel="noreferrer">SCREENPLAY <span>↗</span></a>
+      <a class="script-link" href="./Stickman%20Story.txt" target="_blank" rel="noreferrer">STORY FILE <span>↗</span></a>
     </header>
 
     <main>
       <section class="intro">
-        <div class="eyebrow"><span>ORIGINAL SCI-FI MYSTERY</span><span class="eyebrow-line"></span><span>2049 · LUNAR SOUTH POLE</span></div>
-        <h1>THE ECHO <em>ARCHIVE</em></h1>
-        <p class="tagline">The dead don't call. <span>The evidence does.</span></p>
+        <div class="eyebrow"><span>ORIGINAL STICKMAN ADVENTURE</span><span class="eyebrow-line"></span><span>FRAME 0001 · THE DRAWN WORLD</span></div>
+        <h1>ONE LAST <em>FRAME</em></h1>
+        <p class="tagline">He has one frame left. <span>He’s not going quietly.</span></p>
       </section>
 
       <section class="player-wrap" aria-label="Movie preview player">
         <div class="screen" id="screen">
-          <canvas id="film-canvas" aria-label="Animated 3D lunar film preview"></canvas>
+          <canvas id="film-canvas" aria-label="Animated Three.js stickman adventure preview"></canvas>
           <div class="screen-vignette"></div>
-          <div class="screen-top"><span class="scene-kicker" id="scene-kicker">SEQUENCE 01 / THE SIGNAL</span><span class="screen-time" id="screen-time">00:00:00</span></div>
-          <div class="film-copy" id="film-copy"><span class="copy-rule"></span><div id="copy-overline">KESTREL STATION · 03:17</div><h2 id="copy-title">A signal from the dark.</h2><p id="copy-line">Three short pulses. A pause. Three more.</p></div>
+          <div class="screen-top"><span class="scene-kicker" id="scene-kicker">SCENE 01 / FRAME ZERO</span><span class="screen-time" id="screen-time">00:00:00</span></div>
+          <div class="film-copy" id="film-copy"><span class="copy-rule"></span><div id="copy-overline">FRAME 0001 · NO FLOOR</div><h2 id="copy-title">He falls out of the story.</h2><p id="copy-line">The red line is drawing something behind him.</p></div>
           <div class="subtitle" id="subtitle" aria-live="polite"></div>
           <div class="center-play" id="center-play"><button id="big-play" aria-label="Play movie preview">▶</button><span>PLAY FILM PREVIEW</span></div>
           <div class="sound-indicator"><span class="sound-bars"><i></i><i></i><i></i><i></i></span> ORIGINAL AMBIENCE</div>
         </div>
         <div class="control-bar">
           <button class="icon-button" id="play-toggle" aria-label="Play">▶</button>
-          <div class="timeline-area"><div class="timeline-labels"><span id="time-label">00:00</span><span>FEATURE TIMELINE · 02:00:00</span></div><input id="scrubber" type="range" min="0" max="7200" value="0" step="1" aria-label="Seek two-hour animatic timeline"><div class="sequence-ticks" id="ticks"></div></div>
+          <div class="timeline-area"><div class="timeline-labels"><span id="time-label">00:00:00</span><span>FEATURE TIMELINE · 02:00:00</span></div><input id="scrubber" type="range" min="0" max="7200" value="0" step="1" aria-label="Seek two-hour animatic timeline"><div class="sequence-ticks" id="ticks"></div></div>
           <button class="icon-button" id="mute-toggle" aria-label="Mute sound">♫</button>
           <button class="icon-button fullscreen-button" id="fullscreen-toggle" aria-label="Enter fullscreen" title="Full screen">⛶</button>
           <button class="export-button" id="download"><span class="download-icon">↓</span><span><b>DOWNLOAD PREVIEW</b><small>WEBM · FIRST 2 MIN</small></span></button>
@@ -44,17 +44,17 @@
       </section>
 
       <section class="below-player">
-        <div class="now-playing"><span class="pulse"></span><div><small>NOW PLAYING</small><h3 id="now-title">The Dark Side</h3></div></div>
-        <div class="story-note" id="story-note">A routine calibration catches an impossible signal on Kestrel's aging lunar array.</div>
+        <div class="now-playing"><span class="pulse"></span><div><small>NOW PLAYING</small><h3 id="now-title">Frame Zero</h3></div></div>
+        <div class="story-note" id="story-note">Chalk tumbles through a white world as frames vanish beneath his feet. A red pencil appears where no hand should be.</div>
         <div class="runtime-note"><span class="runtime-icon">◷</span><div><b>02:00:00 TIMELINE</b><small>24 screenplay scenes</small></div></div>
       </section>
 
       <section class="sequence-section">
-        <div class="section-heading"><div><span class="eyebrow-small">24 SCENES · 12 SEQUENCES · 120 MINUTES</span><h2>One signal. <em>Twenty-two years.</em></h2></div><span class="sequence-count">01 <i>—</i> 24 SCENES</span></div>
+        <div class="section-heading"><div><span class="eyebrow-small">24 SCENES · 12 SEQUENCES · 120 MINUTES</span><h2>Twenty-four scenes. <em>One last frame.</em></h2></div><span class="sequence-count">01 <i>—</i> 24 SCENES</span></div>
         <div class="sequence-list" id="sequence-list"></div>
       </section>
     </main>
-    <footer><span>THE ECHO ARCHIVE</span><span>120-MINUTE PROCEDURAL ANIMATIC TIMELINE · NOT A FINISHED FEATURE FILM</span><span>© 2049 AFTERLIGHT</span></footer>
+    <footer><span>ONE LAST FRAME</span><span>120-MINUTE PROCEDURAL ANIMATIC TIMELINE · NOT A FINISHED FEATURE FILM</span><span>FRAME ZERO STUDIO · ORIGINAL STORY</span></footer>
   </div>
   <script type="module" src="./src/main.js"></script>
 </body>

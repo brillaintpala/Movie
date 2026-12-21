@@ -1,0 +1,96 @@
+ONE LAST FRAME
+An original stickman adventure · 120-minute feature story plan
+
+TAGLINE
+He has one frame left. He’s not going quietly.
+
+LOGLINE
+When the unfinished stick figure Chalk discovers that a red pencil is erasing the world around him, he and two discarded characters race through the layers of an abandoned animation file. Every five minutes, another part of their world disappears. The red pencil is not a monster, though: it is an automatic cleanup tool obeying the creator’s old command. To survive, Chalk must get the creator to see them—and convince his friends that an imperfect future is better than a perfect reset.
+
+THE HOOK
+Open in motion. Chalk is already falling. There is no title card and no explanation. A floor is sketched under him, then a red line slices it away. He catches the edge of the frame, stares straight out at the audience and draws one tiny foothold in the white space. The film’s first question is immediate: who is holding the pencil?
+
+CAST
+CHALK — A plain golden stick figure from the first draft. He is observant, stubborn, and afraid that being unfinished means being worthless. His arc is from “make me perfect so I can stay” to choosing an uncertain life that belongs to him.
+
+DASH — A cyan stick figure with a bent leg and a fast mouth. He has survived several project resets and treats every new idea as a trap. His arc is learning that protecting a friend is not the same as freezing them in a safe old version.
+
+DOT — A small pink figure whose body is only partly drawn. She remembers shapes from discarded drafts and can add a line that changes a scene. Her apparent weakness becomes the story’s most powerful ability.
+
+THE ERASER — A red editing tool that appears as a giant pencil. It never speaks at first. Later, it communicates in simple interface phrases. It is not evil; it is following an old “clean up abandoned project” command and trying to compact surviving drawings before the file is removed.
+
+THE CREATOR — A human presence outside the drawn world, seen only through cursor movement, reflections, and the silhouette of a hand. The creator began this animation years ago and has returned to clear an old drive. Never turn the creator into a villain; the real conflict is a choice made without knowing the characters are alive.
+
+THE STORY — 12 SEQUENCES, 24 SCENES
+Each scene is allotted five minutes in the feature timeline. These scene cards are the complete story spine and ending; the browser version is a procedural animatic, not finished five-minute animation for every card.
+
+SEQUENCE 01 — THE FALL (00:00–10:00)
+01. FRAME ZERO (00:00–05:00) — The fall, the missing floor, the red slash. Chalk draws his first foothold and survives by inventing a line that was not in the original scene. He hears a click from outside the frame. Hook: a shadow of a hand crosses the stars.
+
+02. THE RED MARK (05:00–10:00) — Chalk follows the pencil’s red trail and meets Dash, who knows the world rewinds. Dash warns him that a new line attracts the cleanup tool. They hide in a corridor made of abandoned frames. Hook: the corridor begins erasing from both ends.
+
+SEQUENCE 02 — THE MISSING LINE (10:00–20:00)
+03. A LINE BESIDE ME (10:00–15:00) — The two figures cross a stack of blank cels. Dash shows Chalk the trick of stepping between frames while time is paused. They discover a third set of tiny footprints. Hook: a voice from the next cel says Chalk’s name.
+
+04. THE BLANK CORRIDOR (15:00–20:00) — Dot appears, half-drawn and frightened, carrying a margin note that reads “DO NOT EXPORT.” Chalk decides to help her even though Dash insists the note is bait. Hook: the red pencil circles Dot instead of Chalk.
+
+SEQUENCE 03 — DEAD PIXELS (20:00–30:00)
+05. THE SCRAPPED FOLDER (20:00–25:00) — The trio falls into the lost-and-found layer: rejected dragons, a rain cloud with no rain, and a city that never reached its final frame. Dot recognizes the discarded characters. Hook: a dragon’s unfinished wing twitches.
+
+06. THE ONE WHO REMEMBERS (25:00–30:00) — Dot shows that she remembers each reset and can redraw missing parts. She gives the dragon a wing, and it carries them to a safer cel. Hook: the restored wing is immediately selected by a red cursor.
+
+SEQUENCE 04 — THE RED PENCIL (30:00–40:00)
+07. FREEZE FRAME (30:00–35:00) — The world freezes. Chalk and Dash can move only through tiny gaps between frames; Dot’s new lines keep changing what counts as a gap. They escape a red selection box by becoming a sketch of a door. Hook: the pencil follows them through the door.
+
+08. THE PENCIL CHASE (35:00–40:00) — A kinetic chase through paper layers: Chalk draws a fake hallway, Dash rotates the layer, Dot adds a staircase on the ceiling. The pencil erases each escape route but cannot erase the trio’s teamwork. Hook: the red point pauses above the entire world.
+
+SEQUENCE 05 — THE WORLD BELOW (40:00–50:00)
+09. THE LOOPING TOWN (40:00–45:00) — They land in a town where every citizen repeats the same three-second almost-arrival. Dash wants to leave; Chalk refuses to abandon people who do not know they are trapped. Hook: one citizen breaks the loop and looks directly at them.
+
+10. THE BROKEN BRIDGE (45:00–50:00) — A crater cuts off the town. Dot draws the missing span, but her line is shaky. The citizens hold the two sides together while Chalk and Dash cross. Hook: Dot’s line becomes a map to the source of the red pencil.
+
+SEQUENCE 06 — THE RESET (50:00–60:00)
+11. THE ERASED PARADE (50:00–55:00) — The town celebrates its first unscripted day. Then the cleanup routine selects every character as duplicate material. Chalk leads a scramble through a paper-folding parade route. Hook: the selection box locks around the whole city.
+
+12. THE TRUTH IN THE MARGIN (55:00–60:00) — In a margin beyond the selection box, the trio reads an autosave note: the animation file is marked ABANDONED. The red pencil is an automated cleanup command, not a conscious hunter. Hook: a countdown appears—PROJECT PURGE AT MIDNIGHT.
+
+SEQUENCE 07 — THE AUTHOR’S DESK (60:00–70:00)
+13. THE ABANDONED FILE (60:00–65:00) — They climb through layers to the edge of the canvas. Beyond it is a desk, a closed laptop, and the file name ONE_LAST_FRAME_FINAL_FINAL. Hook: the laptop wakes by itself.
+
+14. DOT GOES MISSING (65:00–70:00) — The returning cursor opens a recovery panel and pulls Dot into it. Dash wants to use the moment to escape through the file browser. Chalk turns back for Dot. Hook: the recovery panel reaches 100 percent, but Dot is gone.
+
+SEQUENCE 08 — THE GLITCH (70:00–80:00)
+15. THE COMMAND (70:00–75:00) — The eraser writes “MAKE ROOM” in red. Dash blames Chalk for choosing a rescue over a route out. Chalk admits he is terrified of being a rough draft that nobody wants. Hook: the eraser draws a clean, perfect copy of Chalk.
+
+16. THE ERASER’S MEMORY (75:00–80:00) — The perfect copy glitches. Dash and Chalk discover old saved frames showing the eraser has been trying to preserve the project by compressing what remains. They recover Dot, who escaped by drawing a door onto the progress bar. Hook: the creator’s hand moves toward DELETE.
+
+SEQUENCE 09 — WHAT THE ERASER WANTS (80:00–90:00)
+17. OUTSIDE THE CANVAS (80:00–85:00) — The friends step onto the border of the animation and make the cursor hesitate with a synchronized dance of simple shapes. The creator notices movement but assumes it is a glitch. Hook: the cursor opens the trash folder.
+
+18. THE CREATOR RETURNS (85:00–90:00) — Through a reflection, they see the creator’s tired face and an old notebook full of early character designs. Chalk understands the creator did not abandon them out of cruelty; life moved on. Hook: a dialog asks “Permanently delete this project?”
+
+SEQUENCE 10 — THE FINAL RENDER (90:00–100:00)
+19. THE FALSE SAVE (90:00–95:00) — Dash finds a restore point. It would save the world but reset everyone to their original positions and erase every choice they made. Dash wants the guarantee. Chalk refuses to call a reset survival. Hook: the save point starts overwriting their memories.
+
+20. THE RESCUE RUN (95:00–100:00) — Dot draws an exit through the progress bar. The trio rescues the trapped town, dodging the closing render boundary. They can save only one thing: the old perfect scene or the new imperfect community. Hook: the render queue opens for one final pass.
+
+SEQUENCE 11 — DRAW IT TOGETHER (100:00–110:00)
+21. THE RENDER QUEUE (100:00–105:00) — The group uses the queue as a moving stage. Each citizen adds one line to stabilize the world: a bridge, a wing, a window, a crooked sun. The red pencil returns, now waiting for a command. Hook: the new save point has no author signature.
+
+22. THE LAST SAVE POINT (105:00–110:00) — Chalk, Dash, and Dot create a frame that can hold their whole community without freezing it in place. The eraser asks whether to restore the original or keep the new drawing. Chalk hands the decision to the group. Hook: the Creator’s finger hovers over the trackpad.
+
+SEQUENCE 12 — ONE LAST FRAME (110:00–120:00)
+23. THE HAND LETS GO (110:00–115:00) — The creator sees the characters move in a way that cannot be a loop. They cancel deletion and save a copy, not as a perfect finished product but as a living draft. The eraser lays down its pencil. Hook: the canvas opens to blank white, and nobody knows what comes next.
+
+24. ONE LAST FRAME (115:00–120:00) — Chalk refuses to restore the original first frame. Dot draws a door; Dash draws a crooked road; the town follows them into a world with room for mistakes. Chalk looks at the audience once more, smiles, and steps forward as the picture cuts before the next line is drawn. The ending resolves the deletion threat while leaving a satisfying invitation to imagine what they create next.
+
+HOOK RHYTHM & VISUAL LANGUAGE
+- Cold open on danger before names, logos, or explanation.
+- Put a question, reversal, visual gag, or new risk at each scene turn. Do not use fake cliffhangers; resolve the question on-screen and open a more interesting one.
+- Make the world rules visual: red marks select, blue lines connect, pink lines create. A still frame is dangerous; a newly drawn line can change it.
+- Keep dialogue short and let movement carry emotion. A character hesitating before drawing can say more than a speech.
+- Use one clear silhouette per shot. Action should be readable even with the sound off.
+- Original story and characters. This project is not affiliated with or copying existing stick-figure franchises.
+
+RUNTIME & DELIVERY NOTE
+The player is timed for 24 five-minute scenes (120 minutes total) so the full arc can be explored. The current Three.js implementation is a procedural animatic with scene summaries, not 120 minutes of finished character animation or recorded dialogue. Do not claim a feature film export until every scene has its own authored animation, sound, and final edit.
