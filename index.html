@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080b11" />
+  <meta name="description" content="Watch The Echo Archive — a cinematic, interactive Three.js science-fiction animatic." />
+  <title>The Echo Archive — Lunar Film Preview</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="The Echo Archive home"><span class="brand-mark">E</span><span>AFTERLIGHT <i>PICTURES</i></span></a>
+      <div class="top-meta"><span class="live-dot"></span> 120-MINUTE STORY TIMELINE <span class="meta-divider"></span> PROCEDURAL ANIMATIC</div>
+      <a class="script-link" href="./Script%20.txt" target="_blank" rel="noreferrer">SCREENPLAY <span>↗</span></a>
+    </header>
+
+    <main>
+      <section class="intro">
+        <div class="eyebrow"><span>ORIGINAL SCI-FI MYSTERY</span><span class="eyebrow-line"></span><span>2049 · LUNAR SOUTH POLE</span></div>
+        <h1>THE ECHO <em>ARCHIVE</em></h1>
+        <p class="tagline">The dead don't call. <span>The evidence does.</span></p>
+      </section>
+
+      <section class="player-wrap" aria-label="Movie preview player">
+        <div class="screen" id="screen">
+          <canvas id="film-canvas" aria-label="Animated 3D lunar film preview"></canvas>
+          <div class="screen-vignette"></div>
+          <div class="screen-top"><span class="scene-kicker" id="scene-kicker">SEQUENCE 01 / THE SIGNAL</span><span class="screen-time" id="screen-time">00:00:00</span></div>
+          <div class="film-copy" id="film-copy"><span class="copy-rule"></span><div id="copy-overline">KESTREL STATION · 03:17</div><h2 id="copy-title">A signal from the dark.</h2><p id="copy-line">Three short pulses. A pause. Three more.</p></div>
+          <div class="subtitle" id="subtitle" aria-live="polite"></div>
+          <div class="center-play" id="center-play"><button id="big-play" aria-label="Play movie preview">▶</button><span>PLAY FILM PREVIEW</span></div>
+          <div class="sound-indicator"><span class="sound-bars"><i></i><i></i><i></i><i></i></span> ORIGINAL AMBIENCE</div>
+        </div>
+        <div class="control-bar">
+          <button class="icon-button" id="play-toggle" aria-label="Play">▶</button>
+          <div class="timeline-area"><div class="timeline-labels"><span id="time-label">00:00</span><span>FEATURE TIMELINE · 02:00:00</span></div><input id="scrubber" type="range" min="0" max="7200" value="0" step="1" aria-label="Seek two-hour animatic timeline"><div class="sequence-ticks" id="ticks"></div></div>
+          <button class="icon-button" id="mute-toggle" aria-label="Mute sound">♫</button>
+          <button class="export-button" id="download"><span class="download-icon">↓</span><span><b>DOWNLOAD PREVIEW</b><small>WEBM · FIRST 2 MIN</small></span></button>
+        </div>
+        <div class="export-status" id="export-status" aria-live="polite"></div>
+      </section>
+
+      <section class="below-player">
+        <div class="now-playing"><span class="pulse"></span><div><small>NOW PLAYING</small><h3 id="now-title">The Dark Side</h3></div></div>
+        <div class="story-note" id="story-note">A routine calibration catches an impossible signal on Kestrel's aging lunar array.</div>
+        <div class="runtime-note"><span class="runtime-icon">◷</span><div><b>02:00:00 TIMELINE</b><small>24 screenplay scenes</small></div></div>
+      </section>
+
+      <section class="sequence-section">
+        <div class="section-heading"><div><span class="eyebrow-small">24 SCENES · 12 SEQUENCES · 120 MINUTES</span><h2>One signal. <em>Twenty-two years.</em></h2></div><span class="sequence-count">01 <i>—</i> 24 SCENES</span></div>
+        <div class="sequence-list" id="sequence-list"></div>
+      </section>
+    </main>
+    <footer><span>THE ECHO ARCHIVE</span><span>120-MINUTE PROCEDURAL ANIMATIC TIMELINE · NOT A FINISHED FEATURE FILM</span><span>© 2049 AFTERLIGHT</span></footer>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

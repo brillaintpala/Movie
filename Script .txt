@@ -1,8 +1,10 @@
 THE ECHO ARCHIVE
 An Original Science-Fiction Mystery Thriller
-Tagline: Some signals travel across space. Others travel across a lifetime.
+Tagline: The dead don't call. The evidence does.
 
-Target runtime: 120 minutes
+Alternate poetic tagline: Some signals travel across space. Others travel across a lifetime.
+
+Target runtime: 120 minutes (scripted target; the current scene text is a detailed screenplay treatment, not yet a fully dialogue-complete 120-minute shooting script. See the honest runtime and expansion plan in Part IV.)
 Genre: Science fiction / Mystery / Psychological thriller / Emotional drama
 Setting: The year 2049, primarily on a lunar research station near the Moon's south pole.
 Visual style: Interstellar-inspired scale, restrained cinematic realism, atmospheric isolation, realistic spacecraft interiors and detailed lunar landscapes.
@@ -2155,3 +2157,72 @@ This film is not ultimately about discovering a mysterious signal.
 It is about a daughter discovering that the truth of her father's final decision is different from the story she spent her life believing.
 
 The mystery drives the film. The relationship gives it meaning.
+
+PART IV — AUDIENCE, RUNTIME & RELEASE PACKAGE
+
+A. HONEST RUNTIME NOTE
+
+This document currently contains roughly 5,500 words. Its scene headings allocate 120 minutes on paper, but the written action and dialogue do not yet fill 120 minutes of finished screen time. Runtime labels are not runtime. Do not slow footage, repeat dialogue, or hold empty shots merely to claim a feature-length film.
+
+A conventional feature screenplay is usually around 90–120 pages, with dialogue and action written at playable length. Before production, expand this treatment into a complete shooting screenplay, then time it with table reads and an animatic. Preserve the quiet tone: the extra minutes should come from choices, investigation, relationships and suspense—not padding.
+
+B. THE SHAREABLE PROMISE
+
+One-sentence pitch:
+A woman receives a call from her father—who vanished on the Moon when she was twelve—and the timestamp proves the official story is impossible.
+
+The instant-recognition image:
+A waveform on a lunar station screen. Three pulses. A pause. Three pulses. Then, in a voice that should not exist: “Mira, if you can hear this, don't let them send the clean version.”
+
+Use that line only if it is earned by the mission record and does not contradict Dev's actual final choice. It should be a fragment of an operational warning—not a supernatural message or a convenient explanation. The audience should initially read it as a direct warning; later evidence reveals what “clean version” means. Keep the private family recording separate and private, as established in the story.
+
+C. TRAILER / SHORT-FORM CUT PLAN (PROMOTIONAL ONLY; NOT FILM SCENES)
+
+0–3 seconds: Black screen. Three precise pulses. On-screen text: “A signal arrived from a mission lost 22 years ago.”
+
+3–8 seconds: Mira, lit by the waveform. ORA: “Voice identification: Dev Sen.” Mira: “That's impossible.”
+
+8–16 seconds: Rapid, legible flashes: the abandoned lander, a corrupted timestamp, Hana refusing to answer, a dust-covered recorder beginning to spin. Keep each image tied to the actual plot; reveal no false monster, chase or survival claim.
+
+16–23 seconds: Dev's voice: “Mira, if you can hear this…” Cut before the sentence resolves. Mira: “He didn't disappear when the report says he did.”
+
+23–30 seconds: The three-pulse pattern returns, now synchronized with the station's failing lights. Title: THE ECHO ARCHIVE. End on one breath of silence, then the pulse.
+
+Trailer rule: Sell the mystery and emotional wound, not a more explosive movie than the one being made. Never imply that Dev survived; the story deliberately does not prove that.
+
+D. FEATURE EXPANSION MAP — 12 SEQUENCES / 120 MINUTES
+
+The existing sequence cards total 120 minutes, but each five-minute scene needs playable beats, not just a duration label. Use this map to write the missing material and validate an animatic. Approximate timings are targets and may change after a read-through.
+
+01 — THE SIGNAL (00–10): Let the three-pulse anomaly interrupt a routine calibration. Give Mira a mundane reason to be awake, establish her competence through a small diagnostic problem, and make the voice match feel undeniable before she can rationalize it. End on the first personal address to Mira.
+
+02 — THE OLD STATION (10–20): Establish the decommissioning deadline and the station's geography through a work shift, not exposition. Let Ishan demonstrate a failing relay and Hana insist on preservation protocol. Mira finds that the signal uses a retired Asterion handshake.
+
+03 — THE VOICE (20–30): Verify the signal through independent instruments. Mira compares it with public mission footage; Ishan catches a tiny mismatch in the official timestamp. Hana orders the archive sealed pending review. End with a second transmission that contains a detail only the crew could know.
+
+04 — THE INVESTIGATION (30–40): Make the investigation procedural and tense: access requests, checksum comparisons, a dead data partition, and a disagreement over what counts as proof. Mira's certainty costs her trust. ORA distinguishes “recorded fact” from “inference.”
+
+05 — THE SURFACE (40–50): The EVA is a real risk, not a scenic excursion. A route is blocked by a dust-covered antenna brace; limited battery and delayed communications force Mira and Ishan to decide what evidence to recover. They locate the old lander beacon.
+
+06 — THE ARCHIVE (50–60): Recovering the beacon reveals two incompatible clocks. Make the midpoint a specific, visual contradiction that any viewer can understand: the signed official report predates a raw recording it claims to summarize. The mystery changes from “is the voice real?” to “who altered the record, and why?”
+
+07 — THE MISSING TRUTH (60–70): Mira confronts Hana with the contradiction. Hana admits the review omitted material but does not confess to facts she does not know. Ishan discovers that restoring the damaged log may overwrite the only copy of the personal archive.
+
+08 — THE COST (70–80): Show what the cover story cost each character. Hana explains the institutional pressure without excusing her choice; Mira recognizes how her own certainty has distorted her memory. The crew must choose between preserving a private message and reconstructing operational evidence.
+
+09 — DEV SEN (80–90): The complete operational record gives a human, imperfect account of Dev's last decision. His work protected the crew and mission data, but the personal consequences remain unresolved. The personal recording is discovered separately and is not used as evidence.
+
+10 — THE FINAL WINDOW (90–100): The station's scheduled shutdown threatens the only transmission window. Build suspense from realistic failures—power load, array alignment, corrupted packets and finite battery. Every fix should cost time or sacrifice another system.
+
+11 — THE CHOICE (100–110): Mira chooses to transmit verifiable operational records, including evidence that implicates the review, while keeping Dev's intimate message private. Make the decision active and irreversible; let Hana and Ishan disagree for understandable reasons.
+
+12 — THE QUIET BETWEEN STARS (110–120): Show consequences, not a triumphant press conference. Earth acknowledges the evidence; accountability begins but is not magically complete. Mira records a message of her own, stops herself from replaying Dev's, and leaves the station with grief changed rather than erased.
+
+E. VIRALITY WITHOUT BETRAYING THE FILM
+
+The most repeatable element is the signal itself: three pulses, pause, three pulses. Keep its rhythm consistent in picture, sound and story. Let viewers identify it before characters do, then reward attention with a changed context—not a changed pattern.
+
+Seed fair clues early: two clocks that disagree, a redacted line visible for one frame, a maintenance mark in the wrong place, and Hana correcting Mira's wording before she knows the evidence. Each clue must be explainable on a second viewing and must not require a social-media theory to understand the ending.
+
+Invite discussion with a real moral question: Was Mira right to publish the mission record while withholding the personal recording? Do not manufacture a cliffhanger, fake “based on a true story” claim, or hide the central answer behind a sequel. The final emotional image should stand alone.
+
